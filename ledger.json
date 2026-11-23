@@ -1,5 +1,5 @@
 {
- "version": "v2.20",
+ "version": "v2.21",
  "priority": [
   "PVE",
   "PVP",
@@ -1801,6 +1801,9 @@
     ],
     "PVP": [
      "Moving Target + Zen Moment"
+    ],
+    "ABTY": [
+     "Demolitionist + Adrenaline Junkie"
     ]
    },
    "targets": {
@@ -1852,6 +1855,38 @@
        ],
        [
         2387244414
+       ]
+      ],
+      "parts": [
+       [
+        "Arrowhead Brake",
+        "Corkscrew Rifling",
+        "Fluted Barrel"
+       ],
+       [
+        "Accurized Rounds",
+        "Light Mag",
+        "Ricochet Rounds"
+       ]
+      ]
+     }
+    },
+    "ABTY": {
+     "Demolitionist + Adrenaline Junkie": {
+      "traits": [
+       [
+        "Demolitionist"
+       ],
+       [
+        "Adrenaline Junkie"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        3523296417
+       ],
+       [
+        11612903
        ]
       ],
       "parts": [
@@ -2418,6 +2453,9 @@
     "PVP": [
      "Dynamic Sway Reduction + Target Lock"
     ],
+    "ABTY": [
+     "Demolitionist + Adrenaline Junkie"
+    ],
     "UTLY": [
      "Perpetual Motion + Wellspring"
     ]
@@ -2470,6 +2508,37 @@
        ],
        [
         365154968
+       ]
+      ],
+      "parts": [
+       [
+        "Fluted Barrel",
+        "Polygonal Rifling",
+        "Smallbore"
+       ],
+       [
+        "Drop Mag",
+        "Flared Magwell"
+       ]
+      ]
+     }
+    },
+    "ABTY": {
+     "Demolitionist + Adrenaline Junkie": {
+      "traits": [
+       [
+        "Demolitionist"
+       ],
+       [
+        "Adrenaline Junkie"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        3523296417
+       ],
+       [
+        11612903
        ]
       ],
       "parts": [
@@ -5213,9 +5282,6 @@
      "Dynamic Sway Reduction + Quickdraw",
      "Moving Target + Eye of the Storm"
     ],
-    "ABTY": [
-     "Ambitious Assassin + Demolitionist"
-    ],
     "UTLY": [
      "Overflow + Attrition Orbs",
      "Overflow + Demolitionist"
@@ -5327,37 +5393,6 @@
        ],
        [
         699525795
-       ]
-      ],
-      "parts": [
-       [
-        "Arrowhead Brake",
-        "Corkscrew Rifling",
-        "Fluted Barrel"
-       ],
-       [
-        "Drop Mag",
-        "Flared Magwell"
-       ]
-      ]
-     }
-    },
-    "ABTY": {
-     "Ambitious Assassin + Demolitionist": {
-      "traits": [
-       [
-        "Ambitious Assassin"
-       ],
-       [
-        "Demolitionist"
-       ]
-      ],
-      "trait_hashes": [
-       [
-        2010801679
-       ],
-       [
-        3523296417
        ]
       ],
       "parts": [
@@ -6145,7 +6180,8 @@
     ],
     "ELEM": [
      "Repulsor Brace + Demoralize",
-     "Repulsor Brace + Destabilizing Rounds"
+     "Repulsor Brace + Destabilizing Rounds",
+     "Withering Gaze + Aggregate Charge"
     ]
    },
    "targets": {
@@ -6273,6 +6309,36 @@
         "Helical Fletching"
        ]
       ]
+     },
+     "Withering Gaze + Aggregate Charge": {
+      "traits": [
+       [
+        "Withering Gaze"
+       ],
+       [
+        "Aggregate Charge"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        1134488199
+       ],
+       [
+        3764420437
+       ]
+      ],
+      "parts": [
+       [
+        "Agile Bowstring",
+        "Natural String",
+        "Tactile String"
+       ],
+       [
+        "Carbon Arrow Shaft",
+        "Compact Arrow Shaft",
+        "Helical Fletching"
+       ]
+      ]
      }
     }
    }
@@ -6298,6 +6364,7 @@
      "Hip-Fire Grip + Opening Shot"
     ],
     "ELEM": [
+     "Loose Change + Destabilizing Rounds",
      "Repulsor Brace + Demoralize",
      "Repulsor Brace + Destabilizing Rounds"
     ]
@@ -6398,6 +6465,36 @@
        ]
       ]
      },
+     "Loose Change + Destabilizing Rounds": {
+      "traits": [
+       [
+        "Loose Change"
+       ],
+       [
+        "Destabilizing Rounds"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        1119449540
+       ],
+       [
+        2048641572
+       ]
+      ],
+      "parts": [
+       [
+        "Agile Bowstring",
+        "Natural String",
+        "Tactile String"
+       ],
+       [
+        "Carbon Arrow Shaft",
+        "Helical Fletching",
+        "Straight Fletching"
+       ]
+      ]
+     },
      "Repulsor Brace + Demoralize": {
       "traits": [
        [
@@ -6450,7 +6547,8 @@
     ],
     "ABTY": [
      "Offhand Strike + Swashbuckler",
-     "Strategist + Golden Tricorn"
+     "Pugilist + Golden Tricorn",
+     "Pugilist + Swashbuckler"
     ],
     "UTLY": [
      "Attrition Orbs + Wellspring"
@@ -6527,10 +6625,10 @@
      }
     },
     "ABTY": {
-     "Strategist + Golden Tricorn": {
+     "Pugilist + Golden Tricorn": {
       "traits": [
        [
-        "Strategist"
+        "Pugilist"
        ],
        [
         "Golden Tricorn"
@@ -6538,7 +6636,7 @@
       ],
       "trait_hashes": [
        [
-        880644845
+        691659142
        ],
        [
         2610012052
@@ -6569,6 +6667,36 @@
       "trait_hashes": [
        [
         2416023159
+       ],
+       [
+        4082225868
+       ]
+      ],
+      "parts": [
+       [
+        "Agile Bowstring",
+        "Natural String",
+        "Tactile String"
+       ],
+       [
+        "Carbon Arrow Shaft",
+        "Compact Arrow Shaft",
+        "Helical Fletching"
+       ]
+      ]
+     },
+     "Pugilist + Swashbuckler": {
+      "traits": [
+       [
+        "Pugilist"
+       ],
+       [
+        "Swashbuckler"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        691659142
        ],
        [
         4082225868
@@ -6736,7 +6864,9 @@
      "Snapshot Sights + Precision Instrument"
     ],
     "ELEM": [
+     "Slice + Aggregate Charge",
      "Slice + Hatchling",
+     "Tear + Aggregate Charge",
      "Tear + Hatchling"
     ]
    },
@@ -6865,6 +6995,66 @@
         "Helical Fletching"
        ]
       ]
+     },
+     "Tear + Aggregate Charge": {
+      "traits": [
+       [
+        "Tear"
+       ],
+       [
+        "Aggregate Charge"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        960997401
+       ],
+       [
+        3764420437
+       ]
+      ],
+      "parts": [
+       [
+        "Agile Bowstring",
+        "Natural String",
+        "Tactile String"
+       ],
+       [
+        "Carbon Arrow Shaft",
+        "Compact Arrow Shaft",
+        "Helical Fletching"
+       ]
+      ]
+     },
+     "Slice + Aggregate Charge": {
+      "traits": [
+       [
+        "Slice"
+       ],
+       [
+        "Aggregate Charge"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        923806249
+       ],
+       [
+        3764420437
+       ]
+      ],
+      "parts": [
+       [
+        "Agile Bowstring",
+        "Natural String",
+        "Tactile String"
+       ],
+       [
+        "Carbon Arrow Shaft",
+        "Compact Arrow Shaft",
+        "Helical Fletching"
+       ]
+      ]
      }
     }
    }
@@ -6969,6 +7159,9 @@
    "picks": {
     "PVE": [
      "Demolitionist + Kinetic Tremors"
+    ],
+    "ABTY": [
+     "Demolitionist + Adrenaline Junkie"
     ]
    },
    "targets": {
@@ -6988,6 +7181,38 @@
        ],
        [
         3891536761
+       ]
+      ],
+      "parts": [
+       [
+        "Agile Bowstring",
+        "Natural String",
+        "Tactile String"
+       ],
+       [
+        "Carbon Arrow Shaft",
+        "Compact Arrow Shaft",
+        "Helical Fletching"
+       ]
+      ]
+     }
+    },
+    "ABTY": {
+     "Demolitionist + Adrenaline Junkie": {
+      "traits": [
+       [
+        "Demolitionist"
+       ],
+       [
+        "Adrenaline Junkie"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        3523296417
+       ],
+       [
+        11612903
        ]
       ],
       "parts": [
@@ -7030,8 +7255,8 @@
      "Slickdraw + Eye of the Storm"
     ],
     "ABTY": [
-     "Pugilist + Swashbuckler",
-     "Strategist + Golden Tricorn"
+     "Pugilist + Golden Tricorn",
+     "Pugilist + Swashbuckler"
     ]
    },
    "targets": {
@@ -7190,13 +7415,13 @@
      }
     },
     "ABTY": {
-     "Pugilist + Swashbuckler": {
+     "Pugilist + Golden Tricorn": {
       "traits": [
        [
         "Pugilist"
        ],
        [
-        "Swashbuckler"
+        "Golden Tricorn"
        ]
       ],
       "trait_hashes": [
@@ -7204,7 +7429,7 @@
         691659142
        ],
        [
-        4082225868
+        2610012052
        ]
       ],
       "parts": [
@@ -7220,21 +7445,21 @@
        ]
       ]
      },
-     "Strategist + Golden Tricorn": {
+     "Pugilist + Swashbuckler": {
       "traits": [
        [
-        "Strategist"
+        "Pugilist"
        ],
        [
-        "Golden Tricorn"
+        "Swashbuckler"
        ]
       ],
       "trait_hashes": [
        [
-        880644845
+        691659142
        ],
        [
-        2610012052
+        4082225868
        ]
       ],
       "parts": [
@@ -7824,6 +8049,7 @@
      "Burning Ambition + Incandescent"
     ],
     "ABTY": [
+     "Pugilist + Golden Tricorn",
      "Pugilist + Swashbuckler"
     ]
    },
@@ -7955,6 +8181,36 @@
      }
     },
     "ABTY": {
+     "Pugilist + Golden Tricorn": {
+      "traits": [
+       [
+        "Pugilist"
+       ],
+       [
+        "Golden Tricorn"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        691659142
+       ],
+       [
+        2610012052
+       ]
+      ],
+      "parts": [
+       [
+        "Agile Bowstring",
+        "Natural String",
+        "Tactile String"
+       ],
+       [
+        "Carbon Arrow Shaft",
+        "Helical Fletching",
+        "Straight Fletching"
+       ]
+      ]
+     },
      "Pugilist + Swashbuckler": {
       "traits": [
        [
@@ -8340,6 +8596,7 @@
      "Slideways + Rangefinder"
     ],
     "ELEM": [
+     "Slice + Aggregate Charge",
      "Slice + Hatchling"
     ]
    },
@@ -8424,6 +8681,36 @@
        ],
        [
         831391274
+       ]
+      ],
+      "parts": [
+       [
+        "Fluted Barrel",
+        "Polygonal Rifling",
+        "Smallbore"
+       ],
+       [
+        "Enhanced Battery",
+        "Particle Repeater",
+        "Projection Fuse"
+       ]
+      ]
+     },
+     "Slice + Aggregate Charge": {
+      "traits": [
+       [
+        "Slice"
+       ],
+       [
+        "Aggregate Charge"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        923806249
+       ],
+       [
+        3764420437
        ]
       ],
       "parts": [
@@ -9043,9 +9330,6 @@
     ],
     "PVP": [
      "Moving Target + Rangefinder"
-    ],
-    "ABTY": [
-     "Ambitious Assassin + Desperate Measures"
     ]
    },
    "targets": {
@@ -9127,38 +9411,6 @@
        ],
        [
         2846385770
-       ]
-      ],
-      "parts": [
-       [
-        "Arrowhead Brake",
-        "Corkscrew Rifling",
-        "Fluted Barrel"
-       ],
-       [
-        "Enhanced Battery",
-        "Particle Repeater",
-        "Projection Fuse"
-       ]
-      ]
-     }
-    },
-    "ABTY": {
-     "Ambitious Assassin + Desperate Measures": {
-      "traits": [
-       [
-        "Ambitious Assassin"
-       ],
-       [
-        "Desperate Measures"
-       ]
-      ],
-      "trait_hashes": [
-       [
-        2010801679
-       ],
-       [
-        2109543898
        ]
       ],
       "parts": [
@@ -9599,9 +9851,6 @@
      "Subsistence + Demolitionist",
      "Subsistence + Golden Tricorn"
     ],
-    "ABTY": [
-     "Ambitious Assassin + Demolitionist"
-    ],
     "UTLY": [
      "Field Prep + Auto-Loading Holster"
     ],
@@ -9687,38 +9936,6 @@
        ],
        [
         2109543898
-       ]
-      ],
-      "parts": [
-       [
-        "Fluted Barrel",
-        "Polygonal Rifling",
-        "Smallbore"
-       ],
-       [
-        "Enhanced Battery",
-        "Particle Repeater",
-        "Projection Fuse"
-       ]
-      ]
-     }
-    },
-    "ABTY": {
-     "Ambitious Assassin + Demolitionist": {
-      "traits": [
-       [
-        "Ambitious Assassin"
-       ],
-       [
-        "Demolitionist"
-       ]
-      ],
-      "trait_hashes": [
-       [
-        2010801679
-       ],
-       [
-        3523296417
        ]
       ],
       "parts": [
@@ -10593,7 +10810,11 @@
      "Subsistence + Hatchling"
     ],
     "ELEM": [
+     "Slice + Aggregate Charge",
      "Slice + Hatchling"
+    ],
+    "ABTY": [
+     "Slice + Strategist"
     ]
    },
    "targets": {
@@ -10645,6 +10866,68 @@
        ],
        [
         831391274
+       ]
+      ],
+      "parts": [
+       [
+        "Arrowhead Brake",
+        "Corkscrew Rifling",
+        "Fluted Barrel"
+       ],
+       [
+        "Enhanced Battery",
+        "Particle Repeater",
+        "Projection Fuse"
+       ]
+      ]
+     },
+     "Slice + Aggregate Charge": {
+      "traits": [
+       [
+        "Slice"
+       ],
+       [
+        "Aggregate Charge"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        923806249
+       ],
+       [
+        3764420437
+       ]
+      ],
+      "parts": [
+       [
+        "Arrowhead Brake",
+        "Corkscrew Rifling",
+        "Fluted Barrel"
+       ],
+       [
+        "Enhanced Battery",
+        "Particle Repeater",
+        "Projection Fuse"
+       ]
+      ]
+     }
+    },
+    "ABTY": {
+     "Slice + Strategist": {
+      "traits": [
+       [
+        "Slice"
+       ],
+       [
+        "Strategist"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        923806249
+       ],
+       [
+        880644845
        ]
       ],
       "parts": [
@@ -11894,9 +12177,6 @@
      "Eddy Current + Collective Action",
      "Eddy Current + Voltshot",
      "Grave Robber + Voltshot"
-    ],
-    "ABTY": [
-     "Strategist + Golden Tricorn"
     ]
    },
    "targets": {
@@ -12072,38 +12352,6 @@
        ],
        [
         3324494224
-       ]
-      ],
-      "parts": [
-       [
-        "Ballistic Tuning",
-        "Lightweight Emitter",
-        "Tempered Truss Rod"
-       ],
-       [
-        "Accurized Rounds",
-        "Appended Mag",
-        "Light Mag"
-       ]
-      ]
-     }
-    },
-    "ABTY": {
-     "Strategist + Golden Tricorn": {
-      "traits": [
-       [
-        "Strategist"
-       ],
-       [
-        "Golden Tricorn"
-       ]
-      ],
-      "trait_hashes": [
-       [
-        880644845
-       ],
-       [
-        2610012052
        ]
       ],
       "parts": [
@@ -12726,6 +12974,9 @@
      "Chain Reaction + Desperate Measures",
      "Envious Assassin + Vorpal Weapon"
     ],
+    "ELEM": [
+     "Slice + Aggregate Charge"
+    ],
     "ABTY": [
      "Demolitionist + Desperate Measures"
     ]
@@ -12777,6 +13028,38 @@
        ],
        [
         2109543898
+       ]
+      ],
+      "parts": [
+       [
+        "Ballistic Tuning",
+        "Lightweight Emitter",
+        "Tempered Truss Rod"
+       ],
+       [
+        "Accurized Rounds",
+        "Appended Mag",
+        "Light Mag"
+       ]
+      ]
+     }
+    },
+    "ELEM": {
+     "Slice + Aggregate Charge": {
+      "traits": [
+       [
+        "Slice"
+       ],
+       [
+        "Aggregate Charge"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        923806249
+       ],
+       [
+        3764420437
        ]
       ],
       "parts": [
@@ -12938,6 +13221,9 @@
     "PVP": [
      "Quickdraw + High Ground"
     ],
+    "ELEM": [
+     "Loose Change + Destabilizing Rounds"
+    ],
     "UTLY": [
      "Enlightened Action + Wellspring"
     ]
@@ -13037,6 +13323,38 @@
       ]
      }
     },
+    "ELEM": {
+     "Loose Change + Destabilizing Rounds": {
+      "traits": [
+       [
+        "Loose Change"
+       ],
+       [
+        "Destabilizing Rounds"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        1119449540
+       ],
+       [
+        2048641572
+       ]
+      ],
+      "parts": [
+       [
+        "Countermass",
+        "Linear Compensator",
+        "Smart Drift Control"
+       ],
+       [
+        "High-Velocity Rounds",
+        "Spike Grenades",
+        "Sticky Grenades"
+       ]
+      ]
+     }
+    },
     "UTLY": {
      "Enlightened Action + Wellspring": {
       "traits": [
@@ -13085,6 +13403,12 @@
    "picks": {
     "PVE": [
      "Envious Arsenal + Bait and Switch"
+    ],
+    "ELEM": [
+     "Loose Change + Jolting Feedback"
+    ],
+    "ABTY": [
+     "Attrition Orbs + Explosive Light"
     ]
    },
    "targets": {
@@ -13119,6 +13443,70 @@
        ]
       ]
      }
+    },
+    "ELEM": {
+     "Loose Change + Jolting Feedback": {
+      "traits": [
+       [
+        "Loose Change"
+       ],
+       [
+        "Jolting Feedback"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        1119449540
+       ],
+       [
+        3966416502
+       ]
+      ],
+      "parts": [
+       [
+        "Countermass",
+        "Quick Launch",
+        "Smart Drift Control"
+       ],
+       [
+        "High-Velocity Rounds",
+        "Spike Grenades",
+        "Sticky Grenades"
+       ]
+      ]
+     }
+    },
+    "ABTY": {
+     "Attrition Orbs + Explosive Light": {
+      "traits": [
+       [
+        "Attrition Orbs"
+       ],
+       [
+        "Explosive Light"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        243981275
+       ],
+       [
+        3194351027
+       ]
+      ],
+      "parts": [
+       [
+        "Countermass",
+        "Quick Launch",
+        "Smart Drift Control"
+       ],
+       [
+        "High-Velocity Rounds",
+        "Spike Grenades",
+        "Sticky Grenades"
+       ]
+      ]
+     }
     }
    }
   },
@@ -13138,6 +13526,9 @@
     "PVE": [
      "Clown Cartridge + Chain Reaction",
      "Reconstruction + Bait and Switch"
+    ],
+    "ELEM": [
+     "Incandescent + Aggregate Charge"
     ]
    },
    "targets": {
@@ -13187,6 +13578,38 @@
        ],
        [
         3078487919
+       ]
+      ],
+      "parts": [
+       [
+        "Countermass",
+        "Quick Launch",
+        "Smart Drift Control"
+       ],
+       [
+        "High-Velocity Rounds",
+        "Spike Grenades",
+        "Sticky Grenades"
+       ]
+      ]
+     }
+    },
+    "ELEM": {
+     "Incandescent + Aggregate Charge": {
+      "traits": [
+       [
+        "Incandescent"
+       ],
+       [
+        "Aggregate Charge"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        4293542123
+       ],
+       [
+        3764420437
        ]
       ],
       "parts": [
@@ -13338,6 +13761,13 @@
    "picks": {
     "PVE": [
      "Incandescent + Swashbuckler"
+    ],
+    "ELEM": [
+     "Incandescent + Aggregate Charge"
+    ],
+    "ABTY": [
+     "Blast Distributor + Adrenaline Junkie",
+     "Demolitionist + Adrenaline Junkie"
     ]
    },
    "targets": {
@@ -13357,6 +13787,100 @@
        ],
        [
         4082225868
+       ]
+      ],
+      "parts": [
+       [
+        "Countermass",
+        "Quick Launch",
+        "Smart Drift Control"
+       ],
+       [
+        "High-Velocity Rounds",
+        "Spike Grenades",
+        "Sticky Grenades"
+       ]
+      ]
+     }
+    },
+    "ELEM": {
+     "Incandescent + Aggregate Charge": {
+      "traits": [
+       [
+        "Incandescent"
+       ],
+       [
+        "Aggregate Charge"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        4293542123
+       ],
+       [
+        3764420437
+       ]
+      ],
+      "parts": [
+       [
+        "Countermass",
+        "Quick Launch",
+        "Smart Drift Control"
+       ],
+       [
+        "High-Velocity Rounds",
+        "Spike Grenades",
+        "Sticky Grenades"
+       ]
+      ]
+     }
+    },
+    "ABTY": {
+     "Demolitionist + Adrenaline Junkie": {
+      "traits": [
+       [
+        "Demolitionist"
+       ],
+       [
+        "Adrenaline Junkie"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        3523296417
+       ],
+       [
+        11612903
+       ]
+      ],
+      "parts": [
+       [
+        "Countermass",
+        "Quick Launch",
+        "Smart Drift Control"
+       ],
+       [
+        "High-Velocity Rounds",
+        "Spike Grenades",
+        "Sticky Grenades"
+       ]
+      ]
+     },
+     "Blast Distributor + Adrenaline Junkie": {
+      "traits": [
+       [
+        "Blast Distributor"
+       ],
+       [
+        "Adrenaline Junkie"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        1017229899
+       ],
+       [
+        11612903
        ]
       ],
       "parts": [
@@ -13665,6 +14189,9 @@
     ],
     "ELEM": [
      "Eddy Current + Jolting Feedback"
+    ],
+    "ABTY": [
+     "Attrition Orbs + Explosive Light"
     ]
    },
    "targets": {
@@ -13870,6 +14397,38 @@
        ],
        [
         3966416502
+       ]
+      ],
+      "parts": [
+       [
+        "Countermass",
+        "Quick Launch",
+        "Smart Drift Control"
+       ],
+       [
+        "High-Velocity Rounds",
+        "Spike Grenades",
+        "Thermoplastic Grenades"
+       ]
+      ]
+     }
+    },
+    "ABTY": {
+     "Attrition Orbs + Explosive Light": {
+      "traits": [
+       [
+        "Attrition Orbs"
+       ],
+       [
+        "Explosive Light"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        243981275
+       ],
+       [
+        3194351027
        ]
       ],
       "parts": [
@@ -14385,13 +14944,13 @@
     "PVP": [
      "Steady Hands + Turnabout"
     ],
+    "ABTY": [
+     "Demolitionist + Desperate Measures",
+     "Demolitionist + Golden Tricorn"
+    ],
     "UTLY": [
      "Demolitionist + Wellspring",
      "Overflow + Wellspring"
-    ],
-    "ABTY": [
-     "Ambitious Assassin + Desperate Measures",
-     "Demolitionist + Desperate Measures"
     ]
    },
    "targets": {
@@ -14455,6 +15014,64 @@
       ]
      }
     },
+    "ABTY": {
+     "Demolitionist + Golden Tricorn": {
+      "traits": [
+       [
+        "Demolitionist"
+       ],
+       [
+        "Golden Tricorn"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        3523296417
+       ],
+       [
+        2610012052
+       ]
+      ],
+      "parts": [
+       [
+        "Countermass",
+        "Linear Compensator",
+        "Smart Drift Control"
+       ],
+       [
+        "High-Velocity Rounds"
+       ]
+      ]
+     },
+     "Demolitionist + Desperate Measures": {
+      "traits": [
+       [
+        "Demolitionist"
+       ],
+       [
+        "Desperate Measures"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        3523296417
+       ],
+       [
+        2109543898
+       ]
+      ],
+      "parts": [
+       [
+        "Countermass",
+        "Linear Compensator",
+        "Smart Drift Control"
+       ],
+       [
+        "High-Velocity Rounds"
+       ]
+      ]
+     }
+    },
     "UTLY": {
      "Demolitionist + Wellspring": {
       "traits": [
@@ -14499,64 +15116,6 @@
        ],
        [
         3592538738
-       ]
-      ],
-      "parts": [
-       [
-        "Countermass",
-        "Linear Compensator",
-        "Smart Drift Control"
-       ],
-       [
-        "High-Velocity Rounds"
-       ]
-      ]
-     }
-    },
-    "ABTY": {
-     "Demolitionist + Desperate Measures": {
-      "traits": [
-       [
-        "Demolitionist"
-       ],
-       [
-        "Desperate Measures"
-       ]
-      ],
-      "trait_hashes": [
-       [
-        3523296417
-       ],
-       [
-        2109543898
-       ]
-      ],
-      "parts": [
-       [
-        "Countermass",
-        "Linear Compensator",
-        "Smart Drift Control"
-       ],
-       [
-        "High-Velocity Rounds"
-       ]
-      ]
-     },
-     "Ambitious Assassin + Desperate Measures": {
-      "traits": [
-       [
-        "Ambitious Assassin"
-       ],
-       [
-        "Desperate Measures"
-       ]
-      ],
-      "trait_hashes": [
-       [
-        2010801679
-       ],
-       [
-        2109543898
        ]
       ],
       "parts": [
@@ -15068,6 +15627,7 @@
      "Field Prep + Demolitionist"
     ],
     "ELEM": [
+     "Incandescent + Aggregate Charge",
      "Incandescent + Elemental Honing"
     ]
    },
@@ -15224,6 +15784,34 @@
         "High-Velocity Rounds"
        ]
       ]
+     },
+     "Incandescent + Aggregate Charge": {
+      "traits": [
+       [
+        "Incandescent"
+       ],
+       [
+        "Aggregate Charge"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        4293542123
+       ],
+       [
+        3764420437
+       ]
+      ],
+      "parts": [
+       [
+        "Countermass",
+        "Quick Launch",
+        "Smart Drift Control"
+       ],
+       [
+        "High-Velocity Rounds"
+       ]
+      ]
      }
     }
    }
@@ -15255,6 +15843,7 @@
      "Heal Clip + Incandescent"
     ],
     "ABTY": [
+     "Demolitionist + Adrenaline Junkie",
      "Demolitionist + Desperate Measures"
     ]
    },
@@ -15435,6 +16024,34 @@
         "High-Velocity Rounds"
        ]
       ]
+     },
+     "Demolitionist + Adrenaline Junkie": {
+      "traits": [
+       [
+        "Demolitionist"
+       ],
+       [
+        "Adrenaline Junkie"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        3523296417
+       ],
+       [
+        11612903
+       ]
+      ],
+      "parts": [
+       [
+        "Countermass",
+        "Linear Compensator",
+        "Smart Drift Control"
+       ],
+       [
+        "High-Velocity Rounds"
+       ]
+      ]
      }
     }
    }
@@ -15455,7 +16072,8 @@
      "Stats for All + Incandescent"
     ],
     "ELEM": [
-     "Heal Clip + Incandescent"
+     "Heal Clip + Incandescent",
+     "Loose Change + Incandescent"
     ],
     "UTLY": [
      "Wellspring + Attrition Orbs"
@@ -15493,6 +16111,34 @@
      }
     },
     "ELEM": {
+     "Loose Change + Incandescent": {
+      "traits": [
+       [
+        "Loose Change"
+       ],
+       [
+        "Incandescent"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        1119449540
+       ],
+       [
+        4293542123
+       ]
+      ],
+      "parts": [
+       [
+        "Countermass",
+        "Linear Compensator",
+        "Smart Drift Control"
+       ],
+       [
+        "High-Velocity Rounds"
+       ]
+      ]
+     },
      "Heal Clip + Incandescent": {
       "traits": [
        [
@@ -15808,9 +16454,6 @@
     "PVP": [
      "Perpetual Motion + Pugilist"
     ],
-    "ABTY": [
-     "Ambitious Assassin + Demolitionist"
-    ],
     "UTLY": [
      "Perpetual Motion + Wellspring"
     ]
@@ -15863,37 +16506,6 @@
        ],
        [
         691659142
-       ]
-      ],
-      "parts": [
-       [
-        "Countermass",
-        "Quick Launch",
-        "Smart Drift Control"
-       ],
-       [
-        "High-Velocity Rounds",
-        "Spike Grenades"
-       ]
-      ]
-     }
-    },
-    "ABTY": {
-     "Ambitious Assassin + Demolitionist": {
-      "traits": [
-       [
-        "Ambitious Assassin"
-       ],
-       [
-        "Demolitionist"
-       ]
-      ],
-      "trait_hashes": [
-       [
-        2010801679
-       ],
-       [
-        3523296417
        ]
       ],
       "parts": [
@@ -15967,9 +16579,6 @@
      "Eddy Current + Rolling Storm",
      "Rolling Storm + Elemental Honing",
      "Rolling Storm + Voltshot"
-    ],
-    "ABTY": [
-     "Ambitious Assassin + Demolitionist"
     ],
     "UTLY": [
      "Impromptu Ammunition + Attrition Orbs"
@@ -16134,36 +16743,6 @@
        ],
        [
         1089671869
-       ]
-      ],
-      "parts": [
-       [
-        "Countermass",
-        "Linear Compensator",
-        "Smart Drift Control"
-       ],
-       [
-        "High-Velocity Rounds"
-       ]
-      ]
-     }
-    },
-    "ABTY": {
-     "Ambitious Assassin + Demolitionist": {
-      "traits": [
-       [
-        "Ambitious Assassin"
-       ],
-       [
-        "Demolitionist"
-       ]
-      ],
-      "trait_hashes": [
-       [
-        2010801679
-       ],
-       [
-        3523296417
        ]
       ],
       "parts": [
@@ -16398,6 +16977,9 @@
     "PVE": [
      "Demolitionist + Frenzy"
     ],
+    "ABTY": [
+     "Demolitionist + Adrenaline Junkie"
+    ],
     "ELEM": [
      "Sympathetic Arsenal + Elemental Honing"
     ]
@@ -16419,6 +17001,38 @@
        ],
        [
         4104185692
+       ]
+      ],
+      "parts": [
+       [
+        "Countermass",
+        "Linear Compensator",
+        "Smart Drift Control"
+       ],
+       [
+        "High-Velocity Rounds",
+        "Spike Grenades",
+        "Sticky Grenades"
+       ]
+      ]
+     }
+    },
+    "ABTY": {
+     "Demolitionist + Adrenaline Junkie": {
+      "traits": [
+       [
+        "Demolitionist"
+       ],
+       [
+        "Adrenaline Junkie"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        3523296417
+       ],
+       [
+        11612903
        ]
       ],
       "parts": [
@@ -16930,8 +17544,12 @@
      "Envious Arsenal + Bait and Switch"
     ],
     "ELEM": [
+     "Chill Clip + Aggregate Charge",
      "Chill Clip + Elemental Honing",
      "Rimestealer + Chill Clip"
+    ],
+    "ABTY": [
+     "Attrition Orbs + Explosive Light"
     ]
    },
    "targets": {
@@ -17013,6 +17631,68 @@
        ],
        [
         1089671869
+       ]
+      ],
+      "parts": [
+       [
+        "Countermass",
+        "Linear Compensator",
+        "Smart Drift Control"
+       ],
+       [
+        "High-Velocity Rounds",
+        "Spike Grenades",
+        "Sticky Grenades"
+       ]
+      ]
+     },
+     "Chill Clip + Aggregate Charge": {
+      "traits": [
+       [
+        "Chill Clip"
+       ],
+       [
+        "Aggregate Charge"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        2978966579
+       ],
+       [
+        3764420437
+       ]
+      ],
+      "parts": [
+       [
+        "Countermass",
+        "Linear Compensator",
+        "Smart Drift Control"
+       ],
+       [
+        "High-Velocity Rounds",
+        "Spike Grenades",
+        "Sticky Grenades"
+       ]
+      ]
+     }
+    },
+    "ABTY": {
+     "Attrition Orbs + Explosive Light": {
+      "traits": [
+       [
+        "Attrition Orbs"
+       ],
+       [
+        "Explosive Light"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        243981275
+       ],
+       [
+        3194351027
        ]
       ],
       "parts": [
@@ -17374,6 +18054,9 @@
      "Demolitionist + Frenzy",
      "Envious Arsenal + Bait and Switch"
     ],
+    "ABTY": [
+     "Demolitionist + Adrenaline Junkie"
+    ],
     "UTLY": [
      "Auto-Loading Holster + Lead from Gold"
     ],
@@ -17429,6 +18112,37 @@
        ],
        [
         3078487919
+       ]
+      ],
+      "parts": [
+       [
+        "Countermass",
+        "Linear Compensator",
+        "Smart Drift Control"
+       ],
+       [
+        "High-Velocity Rounds",
+        "Spike Grenades"
+       ]
+      ]
+     }
+    },
+    "ABTY": {
+     "Demolitionist + Adrenaline Junkie": {
+      "traits": [
+       [
+        "Demolitionist"
+       ],
+       [
+        "Adrenaline Junkie"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        3523296417
+       ],
+       [
+        11612903
        ]
       ],
       "parts": [
@@ -17761,6 +18475,9 @@
     ],
     "PVP": [
      "Threat Detector + Closing Time"
+    ],
+    "ABTY": [
+     "Proximity Power + One-Two Punch"
     ]
    },
    "targets": {
@@ -17811,6 +18528,37 @@
        ],
        [
         1194056669
+       ]
+      ],
+      "parts": [
+       [
+        "Barrel Shroud",
+        "Corkscrew Rifling",
+        "Smoothbore"
+       ],
+       [
+        "Drop Mag",
+        "Flared Magwell"
+       ]
+      ]
+     }
+    },
+    "ABTY": {
+     "Proximity Power + One-Two Punch": {
+      "traits": [
+       [
+        "Proximity Power"
+       ],
+       [
+        "One-Two Punch"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        4190679284
+       ],
+       [
+        2679249093
        ]
       ],
       "parts": [
@@ -18009,6 +18757,7 @@
      "Slice + Hatchling"
     ],
     "ABTY": [
+     "Demolitionist + Adrenaline Junkie",
      "Pugilist + Swashbuckler"
     ]
    },
@@ -18254,6 +19003,35 @@
      }
     },
     "ABTY": {
+     "Demolitionist + Adrenaline Junkie": {
+      "traits": [
+       [
+        "Demolitionist"
+       ],
+       [
+        "Adrenaline Junkie"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        3523296417
+       ],
+       [
+        11612903
+       ]
+      ],
+      "parts": [
+       [
+        "Corkscrew Rifling",
+        "Hammer-Forged Rifling",
+        "Smallbore"
+       ],
+       [
+        "Drop Mag",
+        "Flared Magwell"
+       ]
+      ]
+     },
      "Pugilist + Swashbuckler": {
       "traits": [
        [
@@ -18307,9 +19085,6 @@
     "ELEM": [
      "Headstone + Crystalline Corpsebloom",
      "Rimestealer + Crystalline Corpsebloom"
-    ],
-    "ABTY": [
-     "Strategist + Golden Tricorn"
     ],
     "UTLY": [
      "Attrition Orbs + Demolitionist"
@@ -18423,37 +19198,6 @@
        ],
        [
         2922950962
-       ]
-      ],
-      "parts": [
-       [
-        "Arrowhead Brake",
-        "Corkscrew Rifling",
-        "Fluted Barrel"
-       ],
-       [
-        "Drop Mag",
-        "Flared Magwell"
-       ]
-      ]
-     }
-    },
-    "ABTY": {
-     "Strategist + Golden Tricorn": {
-      "traits": [
-       [
-        "Strategist"
-       ],
-       [
-        "Golden Tricorn"
-       ]
-      ],
-      "trait_hashes": [
-       [
-        880644845
-       ],
-       [
-        2610012052
        ]
       ],
       "parts": [
@@ -20760,6 +21504,10 @@
      "Keep Away + Opening Shot",
      "Moving Target + Opening Shot"
     ],
+    "ABTY": [
+     "Demolitionist + Adrenaline Junkie",
+     "Demolitionist + Osmosis"
+    ],
     "ELEM": [
      "Crystalline Corpsebloom + Rimestealer",
      "Headstone + Rimestealer"
@@ -20916,6 +21664,68 @@
         "Accurized Rounds",
         "Assault Mag",
         "Ricochet Rounds"
+       ]
+      ]
+     }
+    },
+    "ABTY": {
+     "Demolitionist + Adrenaline Junkie": {
+      "traits": [
+       [
+        "Demolitionist"
+       ],
+       [
+        "Adrenaline Junkie"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        3523296417
+       ],
+       [
+        11612903
+       ]
+      ],
+      "parts": [
+       [
+        "Fastdraw HCS",
+        "SteadyHand HCS",
+        "TrueSight HCS"
+       ],
+       [
+        "Accurized Rounds",
+        "Ricochet Rounds",
+        "Tactical Mag"
+       ]
+      ]
+     },
+     "Demolitionist + Osmosis": {
+      "traits": [
+       [
+        "Demolitionist"
+       ],
+       [
+        "Osmosis"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        3523296417
+       ],
+       [
+        1774574192
+       ]
+      ],
+      "parts": [
+       [
+        "Fastdraw HCS",
+        "SteadyHand HCS",
+        "TrueSight HCS"
+       ],
+       [
+        "Accurized Rounds",
+        "Ricochet Rounds",
+        "Tactical Mag"
        ]
       ]
      }
@@ -22173,6 +22983,9 @@
    "picks": {
     "PVE": [
      "Threat Remover + Incandescent"
+    ],
+    "ABTY": [
+     "Proximity Power + One-Two Punch"
     ]
    },
    "targets": {
@@ -22192,6 +23005,37 @@
        ],
        [
         4293542123
+       ]
+      ],
+      "parts": [
+       [
+        "Corkscrew Rifling",
+        "Hammer-Forged Rifling",
+        "Smallbore"
+       ],
+       [
+        "Drop Mag",
+        "Flared Magwell"
+       ]
+      ]
+     }
+    },
+    "ABTY": {
+     "Proximity Power + One-Two Punch": {
+      "traits": [
+       [
+        "Proximity Power"
+       ],
+       [
+        "One-Two Punch"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        4190679284
+       ],
+       [
+        2679249093
        ]
       ],
       "parts": [
@@ -22546,6 +23390,9 @@
      "Eddy Current + Rolling Storm",
      "Eddy Current + Voltshot",
      "Trickle Charge + Rolling Storm"
+    ],
+    "ABTY": [
+     "Proximity Power + One-Two Punch"
     ]
    },
    "targets": {
@@ -22657,6 +23504,38 @@
        ],
        [
         3218042543
+       ]
+      ],
+      "parts": [
+       [
+        "Barrel Shroud",
+        "Corkscrew Rifling",
+        "Smallbore"
+       ],
+       [
+        "Assault Mag",
+        "Ricochet Rounds",
+        "Tactical Mag"
+       ]
+      ]
+     }
+    },
+    "ABTY": {
+     "Proximity Power + One-Two Punch": {
+      "traits": [
+       [
+        "Proximity Power"
+       ],
+       [
+        "One-Two Punch"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        4190679284
+       ],
+       [
+        2679249093
        ]
       ],
       "parts": [
@@ -23357,6 +24236,11 @@
      "Demolitionist + Wellspring",
      "Wellspring + Demolitionist"
     ],
+    "ABTY": [
+     "Demolitionist + Collective Demolition",
+     "Demolitionist + Desperate Measures",
+     "Pugilist + Golden Tricorn"
+    ],
     "PVP": [
      "Keep Away + Opening Shot",
      "Snapshot Sights + Precision Instrument"
@@ -23364,10 +24248,6 @@
     "ELEM": [
      "Elemental Capacitor + Headstone",
      "Rimestealer + Headstone"
-    ],
-    "ABTY": [
-     "Demolitionist + Collective Demolition",
-     "Demolitionist + Desperate Measures"
     ]
    },
    "targets": {
@@ -23549,6 +24429,95 @@
       ]
      }
     },
+    "ABTY": {
+     "Pugilist + Golden Tricorn": {
+      "traits": [
+       [
+        "Pugilist"
+       ],
+       [
+        "Golden Tricorn"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        691659142
+       ],
+       [
+        2610012052
+       ]
+      ],
+      "parts": [
+       [
+        "Fluted Barrel",
+        "Polygonal Rifling",
+        "Smallbore"
+       ],
+       [
+        "Drop Mag",
+        "Flared Magwell"
+       ]
+      ]
+     },
+     "Demolitionist + Desperate Measures": {
+      "traits": [
+       [
+        "Demolitionist"
+       ],
+       [
+        "Desperate Measures"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        3523296417
+       ],
+       [
+        2109543898
+       ]
+      ],
+      "parts": [
+       [
+        "Fluted Barrel",
+        "Polygonal Rifling",
+        "Smallbore"
+       ],
+       [
+        "Drop Mag",
+        "Flared Magwell"
+       ]
+      ]
+     },
+     "Demolitionist + Collective Demolition": {
+      "traits": [
+       [
+        "Demolitionist"
+       ],
+       [
+        "Collective Demolition"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        3523296417
+       ],
+       [
+        4019266109
+       ]
+      ],
+      "parts": [
+       [
+        "Fluted Barrel",
+        "Polygonal Rifling",
+        "Smallbore"
+       ],
+       [
+        "Drop Mag",
+        "Flared Magwell"
+       ]
+      ]
+     }
+    },
     "PVP": {
      "Snapshot Sights + Precision Instrument": {
       "traits": [
@@ -23654,66 +24623,6 @@
        ],
        [
         124408337
-       ]
-      ],
-      "parts": [
-       [
-        "Fluted Barrel",
-        "Polygonal Rifling",
-        "Smallbore"
-       ],
-       [
-        "Drop Mag",
-        "Flared Magwell"
-       ]
-      ]
-     }
-    },
-    "ABTY": {
-     "Demolitionist + Desperate Measures": {
-      "traits": [
-       [
-        "Demolitionist"
-       ],
-       [
-        "Desperate Measures"
-       ]
-      ],
-      "trait_hashes": [
-       [
-        3523296417
-       ],
-       [
-        2109543898
-       ]
-      ],
-      "parts": [
-       [
-        "Fluted Barrel",
-        "Polygonal Rifling",
-        "Smallbore"
-       ],
-       [
-        "Drop Mag",
-        "Flared Magwell"
-       ]
-      ]
-     },
-     "Demolitionist + Collective Demolition": {
-      "traits": [
-       [
-        "Demolitionist"
-       ],
-       [
-        "Collective Demolition"
-       ]
-      ],
-      "trait_hashes": [
-       [
-        3523296417
-       ],
-       [
-        4019266109
        ]
       ],
       "parts": [
@@ -25819,6 +26728,9 @@
     ],
     "PVP": [
      "Keep Away + Moving Target"
+    ],
+    "ELEM": [
+     "Destabilizing Rounds + Loose Change"
     ]
    },
    "targets": {
@@ -25870,6 +26782,38 @@
        ],
        [
         588594999
+       ]
+      ],
+      "parts": [
+       [
+        "Arrowhead Brake",
+        "Corkscrew Rifling",
+        "Fluted Barrel"
+       ],
+       [
+        "Enhanced Battery",
+        "Particle Repeater",
+        "Projection Fuse"
+       ]
+      ]
+     }
+    },
+    "ELEM": {
+     "Destabilizing Rounds + Loose Change": {
+      "traits": [
+       [
+        "Destabilizing Rounds"
+       ],
+       [
+        "Loose Change"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        2048641572
+       ],
+       [
+        1119449540
        ]
       ],
       "parts": [
@@ -26501,6 +27445,7 @@
      "Auto-Loading Holster + Demolitionist"
     ],
     "ELEM": [
+     "Jolting Feedback + Aggregate Charge",
      "Jolting Feedback + Elemental Honing"
     ]
    },
@@ -26615,6 +27560,36 @@
        ],
        [
         1089671869
+       ]
+      ],
+      "parts": [
+       [
+        "Arrowhead Brake",
+        "Corkscrew Rifling",
+        "Fluted Barrel"
+       ],
+       [
+        "Enhanced Battery",
+        "Particle Repeater",
+        "Projection Fuse"
+       ]
+      ]
+     },
+     "Jolting Feedback + Aggregate Charge": {
+      "traits": [
+       [
+        "Jolting Feedback"
+       ],
+       [
+        "Aggregate Charge"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        3966416502
+       ],
+       [
+        3764420437
        ]
       ],
       "parts": [
@@ -27009,9 +27984,6 @@
      "Dynamic Sway Reduction + Target Lock",
      "Quickdraw + Tap the Trigger"
     ],
-    "ABTY": [
-     "Ambitious Assassin + Demolitionist"
-    ],
     "UTLY": [
      "Field Prep + Wellspring"
     ],
@@ -27129,38 +28101,6 @@
        ],
        [
         365154968
-       ]
-      ],
-      "parts": [
-       [
-        "Corkscrew Rifling",
-        "Hammer-Forged Rifling",
-        "Smallbore"
-       ],
-       [
-        "Accurized Rounds",
-        "Ricochet Rounds",
-        "Tactical Mag"
-       ]
-      ]
-     }
-    },
-    "ABTY": {
-     "Ambitious Assassin + Demolitionist": {
-      "traits": [
-       [
-        "Ambitious Assassin"
-       ],
-       [
-        "Demolitionist"
-       ]
-      ],
-      "trait_hashes": [
-       [
-        2010801679
-       ],
-       [
-        3523296417
        ]
       ],
       "parts": [
@@ -27544,6 +28484,10 @@
     ],
     "PVP": [
      "Tap the Trigger + Pulse Monitor"
+    ],
+    "ELEM": [
+     "Demoralize + Aggregate Charge",
+     "Destabilizing Rounds + Aggregate Charge"
     ]
    },
    "targets": {
@@ -27625,6 +28569,68 @@
        ],
        [
         205890336
+       ]
+      ],
+      "parts": [
+       [
+        "Fluted Barrel",
+        "Polygonal Rifling",
+        "Smallbore"
+       ],
+       [
+        "Flared Magwell",
+        "Ricochet Rounds",
+        "Tactical Mag"
+       ]
+      ]
+     }
+    },
+    "ELEM": {
+     "Destabilizing Rounds + Aggregate Charge": {
+      "traits": [
+       [
+        "Destabilizing Rounds"
+       ],
+       [
+        "Aggregate Charge"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        2048641572
+       ],
+       [
+        3764420437
+       ]
+      ],
+      "parts": [
+       [
+        "Fluted Barrel",
+        "Polygonal Rifling",
+        "Smallbore"
+       ],
+       [
+        "Flared Magwell",
+        "Ricochet Rounds",
+        "Tactical Mag"
+       ]
+      ]
+     },
+     "Demoralize + Aggregate Charge": {
+      "traits": [
+       [
+        "Demoralize"
+       ],
+       [
+        "Aggregate Charge"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        1464081238
+       ],
+       [
+        3764420437
        ]
       ],
       "parts": [
@@ -27809,6 +28815,10 @@
     "PVP": [
      "Turnabout + Target Lock"
     ],
+    "ABTY": [
+     "Adrenaline Junkie + Demolitionist",
+     "Osmosis + Demolitionist"
+    ],
     "UTLY": [
      "Overflow + Demolitionist"
     ]
@@ -27862,6 +28872,68 @@
        ],
        [
         365154968
+       ]
+      ],
+      "parts": [
+       [
+        "Corkscrew Rifling",
+        "Hammer-Forged Rifling",
+        "Smallbore"
+       ],
+       [
+        "Accurized Rounds",
+        "Ricochet Rounds",
+        "Tactical Mag"
+       ]
+      ]
+     }
+    },
+    "ABTY": {
+     "Adrenaline Junkie + Demolitionist": {
+      "traits": [
+       [
+        "Adrenaline Junkie"
+       ],
+       [
+        "Demolitionist"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        11612903
+       ],
+       [
+        3523296417
+       ]
+      ],
+      "parts": [
+       [
+        "Corkscrew Rifling",
+        "Hammer-Forged Rifling",
+        "Smallbore"
+       ],
+       [
+        "Accurized Rounds",
+        "Ricochet Rounds",
+        "Tactical Mag"
+       ]
+      ]
+     },
+     "Osmosis + Demolitionist": {
+      "traits": [
+       [
+        "Osmosis"
+       ],
+       [
+        "Demolitionist"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        1774574192
+       ],
+       [
+        3523296417
        ]
       ],
       "parts": [
@@ -27933,7 +29005,6 @@
      "Pulse Monitor + Target Lock"
     ],
     "ABTY": [
-     "Ambitious Assassin + Desperate Measures",
      "Demolitionist + Desperate Measures"
     ]
    },
@@ -28062,36 +29133,6 @@
         "Tactical Mag"
        ]
       ]
-     },
-     "Ambitious Assassin + Desperate Measures": {
-      "traits": [
-       [
-        "Ambitious Assassin"
-       ],
-       [
-        "Desperate Measures"
-       ]
-      ],
-      "trait_hashes": [
-       [
-        2010801679
-       ],
-       [
-        2109543898
-       ]
-      ],
-      "parts": [
-       [
-        "Corkscrew Rifling",
-        "Hammer-Forged Rifling",
-        "Smallbore"
-       ],
-       [
-        "Accurized Rounds",
-        "Ricochet Rounds",
-        "Tactical Mag"
-       ]
-      ]
      }
     }
    }
@@ -28118,10 +29159,14 @@
     "PVP": [
      "Dynamic Sway Reduction + Tap the Trigger"
     ],
+    "ABTY": [
+     "Demolitionist + Adrenaline Junkie"
+    ],
     "UTLY": [
      "Rewind Rounds + Thresh"
     ],
     "ELEM": [
+     "Destabilizing Rounds + Aggregate Charge",
      "Destabilizing Rounds + Demoralize",
      "Destabilizing Rounds + Elemental Honing"
     ]
@@ -28219,6 +29264,37 @@
       ]
      }
     },
+    "ABTY": {
+     "Demolitionist + Adrenaline Junkie": {
+      "traits": [
+       [
+        "Demolitionist"
+       ],
+       [
+        "Adrenaline Junkie"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        3523296417
+       ],
+       [
+        11612903
+       ]
+      ],
+      "parts": [
+       [
+        "Corkscrew Rifling",
+        "Hammer-Forged Rifling",
+        "Smallbore"
+       ],
+       [
+        "Drop Mag",
+        "Flared Magwell"
+       ]
+      ]
+     }
+    },
     "UTLY": {
      "Rewind Rounds + Thresh": {
       "traits": [
@@ -28266,6 +29342,36 @@
        ],
        [
         1089671869
+       ]
+      ],
+      "parts": [
+       [
+        "Arrowhead Brake",
+        "Corkscrew Rifling",
+        "Fluted Barrel"
+       ],
+       [
+        "Accurized Rounds",
+        "Light Mag",
+        "Ricochet Rounds"
+       ]
+      ]
+     },
+     "Destabilizing Rounds + Aggregate Charge": {
+      "traits": [
+       [
+        "Destabilizing Rounds"
+       ],
+       [
+        "Aggregate Charge"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        2048641572
+       ],
+       [
+        3764420437
        ]
       ],
       "parts": [
@@ -29066,6 +30172,9 @@
      "Slice + Meganeura",
      "Slice + Tear"
     ],
+    "ABTY": [
+     "Slice + Strategist"
+    ],
     "UTLY": [
      "Triple Tap + Rewind Rounds"
     ]
@@ -29205,6 +30314,37 @@
        ],
        [
         657025441
+       ]
+      ],
+      "parts": [
+       [
+        "Fluted Barrel",
+        "Polygonal Rifling",
+        "Smallbore"
+       ],
+       [
+        "Drop Mag",
+        "Flared Magwell"
+       ]
+      ]
+     }
+    },
+    "ABTY": {
+     "Slice + Strategist": {
+      "traits": [
+       [
+        "Slice"
+       ],
+       [
+        "Strategist"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        923806249
+       ],
+       [
+        880644845
        ]
       ],
       "parts": [
@@ -30032,6 +31172,9 @@
      "Hip-Fire Grip + Target Lock",
      "Triple Tap + Target Lock"
     ],
+    "ABTY": [
+     "Demolitionist + Adrenaline Junkie"
+    ],
     "UTLY": [
      "Triple Tap + Wellspring"
     ],
@@ -30176,6 +31319,37 @@
        ],
        [
         365154968
+       ]
+      ],
+      "parts": [
+       [
+        "Fluted Barrel",
+        "Polygonal Rifling",
+        "Smallbore"
+       ],
+       [
+        "Drop Mag",
+        "Flared Magwell"
+       ]
+      ]
+     }
+    },
+    "ABTY": {
+     "Demolitionist + Adrenaline Junkie": {
+      "traits": [
+       [
+        "Demolitionist"
+       ],
+       [
+        "Adrenaline Junkie"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        3523296417
+       ],
+       [
+        11612903
        ]
       ],
       "parts": [
@@ -31389,6 +32563,7 @@
      "Zen Moment + Headseeker"
     ],
     "ABTY": [
+     "Demolitionist + Adrenaline Junkie",
      "Offhand Strike + Swashbuckler",
      "Pugilist + Swashbuckler"
     ],
@@ -31522,6 +32697,36 @@
      }
     },
     "ABTY": {
+     "Demolitionist + Adrenaline Junkie": {
+      "traits": [
+       [
+        "Demolitionist"
+       ],
+       [
+        "Adrenaline Junkie"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        3523296417
+       ],
+       [
+        11612903
+       ]
+      ],
+      "parts": [
+       [
+        "Arrowhead Brake",
+        "Corkscrew Rifling",
+        "Fluted Barrel"
+       ],
+       [
+        "Accurized Rounds",
+        "Light Mag",
+        "Ricochet Rounds"
+       ]
+      ]
+     },
      "Offhand Strike + Swashbuckler": {
       "traits": [
        [
@@ -32245,6 +33450,10 @@
     ],
     "PVP": [
      "Snapshot Sights + Rangefinder"
+    ],
+    "ABTY": [
+     "Demolitionist + Adrenaline Junkie",
+     "Pugilist + Blunt Execution Rounds"
     ]
    },
    "targets": {
@@ -32311,6 +33520,68 @@
        ]
       ]
      }
+    },
+    "ABTY": {
+     "Demolitionist + Adrenaline Junkie": {
+      "traits": [
+       [
+        "Demolitionist"
+       ],
+       [
+        "Adrenaline Junkie"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        3523296417
+       ],
+       [
+        11612903
+       ]
+      ],
+      "parts": [
+       [
+        "Corkscrew Rifling",
+        "Hammer-Forged Rifling",
+        "Smallbore"
+       ],
+       [
+        "Accurized Rounds",
+        "Flared Magwell",
+        "Ricochet Rounds"
+       ]
+      ]
+     },
+     "Pugilist + Blunt Execution Rounds": {
+      "traits": [
+       [
+        "Pugilist"
+       ],
+       [
+        "Blunt Execution Rounds"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        691659142
+       ],
+       [
+        454085387
+       ]
+      ],
+      "parts": [
+       [
+        "Corkscrew Rifling",
+        "Hammer-Forged Rifling",
+        "Smallbore"
+       ],
+       [
+        "Accurized Rounds",
+        "Flared Magwell",
+        "Ricochet Rounds"
+       ]
+      ]
+     }
     }
    }
   },
@@ -32339,7 +33610,8 @@
      "Opening Shot + Headseeker"
     ],
     "ABTY": [
-     "Demolitionist + Desperate Measures"
+     "Demolitionist + Desperate Measures",
+     "Demolitionist + Osmosis"
     ]
    },
    "targets": {
@@ -32537,6 +33809,35 @@
        ],
        [
         2109543898
+       ]
+      ],
+      "parts": [
+       [
+        "Arrowhead Brake",
+        "Corkscrew Rifling",
+        "Fluted Barrel"
+       ],
+       [
+        "Drop Mag",
+        "Flared Magwell"
+       ]
+      ]
+     },
+     "Demolitionist + Osmosis": {
+      "traits": [
+       [
+        "Demolitionist"
+       ],
+       [
+        "Osmosis"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        3523296417
+       ],
+       [
+        1774574192
        ]
       ],
       "parts": [
@@ -33304,6 +34605,9 @@
     ],
     "ELEM": [
      "Eddy Current + Rolling Storm"
+    ],
+    "ABTY": [
+     "Demolitionist + Adrenaline Junkie"
     ]
    },
    "targets": {
@@ -33387,6 +34691,38 @@
        ],
        [
         3218042543
+       ]
+      ],
+      "parts": [
+       [
+        "Arrowhead Brake",
+        "Corkscrew Rifling",
+        "Fluted Barrel"
+       ],
+       [
+        "Flared Magwell",
+        "Ricochet Rounds",
+        "Tactical Mag"
+       ]
+      ]
+     }
+    },
+    "ABTY": {
+     "Demolitionist + Adrenaline Junkie": {
+      "traits": [
+       [
+        "Demolitionist"
+       ],
+       [
+        "Adrenaline Junkie"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        3523296417
+       ],
+       [
+        11612903
        ]
       ],
       "parts": [
@@ -33550,6 +34886,7 @@
      "Slideways + Thresh"
     ],
     "ELEM": [
+     "Demoralize + Aggregate Charge",
      "Demoralize + Destabilizing Rounds",
      "Repulsor Brace + Destabilizing Rounds",
      "Repulsor Brace + Elemental Capacitor"
@@ -33821,6 +35158,36 @@
        ],
        [
         2048641572
+       ]
+      ],
+      "parts": [
+       [
+        "Arrowhead Brake",
+        "Corkscrew Rifling",
+        "Fluted Barrel"
+       ],
+       [
+        "Accurized Rounds",
+        "Light Mag",
+        "Ricochet Rounds"
+       ]
+      ]
+     },
+     "Demoralize + Aggregate Charge": {
+      "traits": [
+       [
+        "Demoralize"
+       ],
+       [
+        "Aggregate Charge"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        1464081238
+       ],
+       [
+        3764420437
        ]
       ],
       "parts": [
@@ -34172,7 +35539,8 @@
      "Demolitionist + Frenzy"
     ],
     "ELEM": [
-     "Destabilizing Rounds + Demoralize",
+     "Loose Change + Demoralize",
+     "Loose Change + Withering Gaze",
      "Repulsor Brace + Demoralize",
      "Repulsor Brace + Withering Gaze"
     ]
@@ -34241,6 +35609,36 @@
        ]
       ]
      },
+     "Loose Change + Withering Gaze": {
+      "traits": [
+       [
+        "Loose Change"
+       ],
+       [
+        "Withering Gaze"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        1119449540
+       ],
+       [
+        1134488199
+       ]
+      ],
+      "parts": [
+       [
+        "Arrowhead Brake",
+        "Corkscrew Rifling",
+        "Fluted Barrel"
+       ],
+       [
+        "Light Heatsink",
+        "Projection Fuse",
+        "Tactical Heatsink"
+       ]
+      ]
+     },
      "Repulsor Brace + Demoralize": {
       "traits": [
        [
@@ -34271,10 +35669,10 @@
        ]
       ]
      },
-     "Destabilizing Rounds + Demoralize": {
+     "Loose Change + Demoralize": {
       "traits": [
        [
-        "Destabilizing Rounds"
+        "Loose Change"
        ],
        [
         "Demoralize"
@@ -34282,7 +35680,7 @@
       ],
       "trait_hashes": [
        [
-        2048641572
+        1119449540
        ],
        [
         1464081238
@@ -34915,6 +36313,7 @@
      "Repulsor Brace + Withering Gaze"
     ],
     "ABTY": [
+     "Demolitionist + Adrenaline Junkie",
      "Demolitionist + Desperate Measures",
      "Pugilist + Swashbuckler"
     ]
@@ -35130,6 +36529,35 @@
        ]
       ]
      },
+     "Demolitionist + Adrenaline Junkie": {
+      "traits": [
+       [
+        "Demolitionist"
+       ],
+       [
+        "Adrenaline Junkie"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        3523296417
+       ],
+       [
+        11612903
+       ]
+      ],
+      "parts": [
+       [
+        "Fluted Barrel",
+        "Polygonal Rifling",
+        "Smallbore"
+       ],
+       [
+        "Drop Mag",
+        "Flared Magwell"
+       ]
+      ]
+     },
      "Pugilist + Swashbuckler": {
       "traits": [
        [
@@ -35266,6 +36694,9 @@
     ],
     "PVP": [
      "Moving Target + Headseeker"
+    ],
+    "ABTY": [
+     "Strategist + Slice"
     ]
    },
    "targets": {
@@ -35316,6 +36747,37 @@
        ],
        [
         460017080
+       ]
+      ],
+      "parts": [
+       [
+        "Arrowhead Brake",
+        "Corkscrew Rifling",
+        "Fluted Barrel"
+       ],
+       [
+        "Drop Mag",
+        "Flared Magwell"
+       ]
+      ]
+     }
+    },
+    "ABTY": {
+     "Strategist + Slice": {
+      "traits": [
+       [
+        "Strategist"
+       ],
+       [
+        "Slice"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        880644845
+       ],
+       [
+        923806249
        ]
       ],
       "parts": [
@@ -35474,6 +36936,9 @@
     ],
     "ELEM": [
      "Headstone + Rimestealer"
+    ],
+    "ABTY": [
+     "Grave Robber + Pugilist"
     ]
    },
    "targets": {
@@ -35584,6 +37049,37 @@
        ],
        [
         1955165503
+       ]
+      ],
+      "parts": [
+       [
+        "Arrowhead Brake",
+        "Corkscrew Rifling",
+        "Fluted Barrel"
+       ],
+       [
+        "Drop Mag",
+        "Flared Magwell"
+       ]
+      ]
+     }
+    },
+    "ABTY": {
+     "Grave Robber + Pugilist": {
+      "traits": [
+       [
+        "Grave Robber"
+       ],
+       [
+        "Pugilist"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        1631667848
+       ],
+       [
+        691659142
        ]
       ],
       "parts": [
@@ -35837,6 +37333,9 @@
     "PVP": [
      "Perpetual Motion + Turnabout"
     ],
+    "ABTY": [
+     "Demolitionist + Adrenaline Junkie"
+    ],
     "UTLY": [
      "Perpetual Motion + Wellspring"
     ]
@@ -35890,6 +37389,38 @@
        ],
        [
         2209918983
+       ]
+      ],
+      "parts": [
+       [
+        "Corkscrew Rifling",
+        "Hammer-Forged Rifling",
+        "Smallbore"
+       ],
+       [
+        "Accurized Rounds",
+        "Assault Mag",
+        "Ricochet Rounds"
+       ]
+      ]
+     }
+    },
+    "ABTY": {
+     "Demolitionist + Adrenaline Junkie": {
+      "traits": [
+       [
+        "Demolitionist"
+       ],
+       [
+        "Adrenaline Junkie"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        3523296417
+       ],
+       [
+        11612903
        ]
       ],
       "parts": [
@@ -36438,6 +37969,9 @@
      "Eddy Current + Jolting Feedback",
      "Eddy Current + Rolling Storm",
      "Trickle Charge + Rolling Storm"
+    ],
+    "ABTY": [
+     "Blast Distributor + Adrenaline Junkie"
     ]
    },
    "targets": {
@@ -36579,6 +38113,38 @@
        ],
        [
         3218042543
+       ]
+      ],
+      "parts": [
+       [
+        "Countermass",
+        "Quick Launch",
+        "Smart Drift Control"
+       ],
+       [
+        "Flared Magwell",
+        "High-Velocity Rounds",
+        "Tactical Mag"
+       ]
+      ]
+     }
+    },
+    "ABTY": {
+     "Blast Distributor + Adrenaline Junkie": {
+      "traits": [
+       [
+        "Blast Distributor"
+       ],
+       [
+        "Adrenaline Junkie"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        1017229899
+       ],
+       [
+        11612903
        ]
       ],
       "parts": [
@@ -38348,6 +39914,9 @@
    "picks": {
     "PVE": [
      "Reconstruction + Explosive Light"
+    ],
+    "ABTY": [
+     "Attrition Orbs + Explosive Light"
     ]
    },
    "targets": {
@@ -38364,6 +39933,37 @@
       "trait_hashes": [
        [
         1523832109
+       ],
+       [
+        3194351027
+       ]
+      ],
+      "parts": [
+       [
+        "Countermass",
+        "Linear Compensator",
+        "Smart Drift Control"
+       ],
+       [
+        "High-Velocity Rounds",
+        "Impact Casing"
+       ]
+      ]
+     }
+    },
+    "ABTY": {
+     "Attrition Orbs + Explosive Light": {
+      "traits": [
+       [
+        "Attrition Orbs"
+       ],
+       [
+        "Explosive Light"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        243981275
        ],
        [
         3194351027
@@ -38557,9 +40157,6 @@
     "UTLY": [
      "Field Prep + Auto-Loading Holster",
      "Overflow + Auto-Loading Holster"
-    ],
-    "ABTY": [
-     "Ambitious Assassin + Collective Demolition"
     ]
    },
    "targets": {
@@ -38713,37 +40310,6 @@
        ]
       ]
      }
-    },
-    "ABTY": {
-     "Ambitious Assassin + Collective Demolition": {
-      "traits": [
-       [
-        "Ambitious Assassin"
-       ],
-       [
-        "Collective Demolition"
-       ]
-      ],
-      "trait_hashes": [
-       [
-        2010801679
-       ],
-       [
-        4019266109
-       ]
-      ],
-      "parts": [
-       [
-        "Countermass",
-        "Quick Launch",
-        "Smart Drift Control"
-       ],
-       [
-        "High-Velocity Rounds",
-        "Impact Casing"
-       ]
-      ]
-     }
     }
    }
   },
@@ -38824,6 +40390,7 @@
      "Perpetual Motion + Chill Clip"
     ],
     "ELEM": [
+     "Chill Clip + Aggregate Charge",
      "Chill Clip + Elemental Honing",
      "Rimestealer + Chill Clip",
      "Rimestealer + Elemental Honing"
@@ -39037,6 +40604,35 @@
         "Impact Casing"
        ]
       ]
+     },
+     "Chill Clip + Aggregate Charge": {
+      "traits": [
+       [
+        "Chill Clip"
+       ],
+       [
+        "Aggregate Charge"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        2978966579
+       ],
+       [
+        3764420437
+       ]
+      ],
+      "parts": [
+       [
+        "Countermass",
+        "Quick Launch",
+        "Smart Drift Control"
+       ],
+       [
+        "High-Velocity Rounds",
+        "Impact Casing"
+       ]
+      ]
      }
     }
    }
@@ -39148,13 +40744,14 @@
      "Field Prep + Quickdraw"
     ],
     "ELEM": [
+     "Slice + Aggregate Charge",
      "Slice + Elemental Honing",
      "Slice + Hatchling",
      "Sympathetic Arsenal + Elemental Honing",
      "Sympathetic Arsenal + Hatchling"
     ],
     "ABTY": [
-     "Ambitious Assassin + Desperate Measures",
+     "Demolitionist + Adrenaline Junkie",
      "Demolitionist + Desperate Measures"
     ]
    },
@@ -39366,6 +40963,35 @@
         "Impact Casing"
        ]
       ]
+     },
+     "Slice + Aggregate Charge": {
+      "traits": [
+       [
+        "Slice"
+       ],
+       [
+        "Aggregate Charge"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        923806249
+       ],
+       [
+        3764420437
+       ]
+      ],
+      "parts": [
+       [
+        "Countermass",
+        "Quick Launch",
+        "Smart Drift Control"
+       ],
+       [
+        "High-Velocity Rounds",
+        "Impact Casing"
+       ]
+      ]
      }
     },
     "ABTY": {
@@ -39398,21 +41024,21 @@
        ]
       ]
      },
-     "Ambitious Assassin + Desperate Measures": {
+     "Demolitionist + Adrenaline Junkie": {
       "traits": [
        [
-        "Ambitious Assassin"
+        "Demolitionist"
        ],
        [
-        "Desperate Measures"
+        "Adrenaline Junkie"
        ]
       ],
       "trait_hashes": [
        [
-        2010801679
+        3523296417
        ],
        [
-        2109543898
+        11612903
        ]
       ],
       "parts": [
@@ -39618,15 +41244,14 @@
     "PVP": [
      "Threat Detector + Quickdraw"
     ],
-    "ABTY": [
-     "Ambitious Assassin + Demolitionist",
-     "Demolitionist + Ambitious Assassin"
-    ],
     "UTLY": [
      "Field Prep + Demolitionist"
     ],
     "ELEM": [
      "Rolling Storm + Voltshot"
+    ],
+    "ABTY": [
+     "Demolitionist + Adrenaline Junkie"
     ]
    },
    "targets": {
@@ -39721,66 +41346,6 @@
       ]
      }
     },
-    "ABTY": {
-     "Demolitionist + Ambitious Assassin": {
-      "traits": [
-       [
-        "Demolitionist"
-       ],
-       [
-        "Ambitious Assassin"
-       ]
-      ],
-      "trait_hashes": [
-       [
-        3523296417
-       ],
-       [
-        2010801679
-       ]
-      ],
-      "parts": [
-       [
-        "Countermass",
-        "Quick Launch",
-        "Smart Drift Control"
-       ],
-       [
-        "High-Velocity Rounds",
-        "Impact Casing"
-       ]
-      ]
-     },
-     "Ambitious Assassin + Demolitionist": {
-      "traits": [
-       [
-        "Ambitious Assassin"
-       ],
-       [
-        "Demolitionist"
-       ]
-      ],
-      "trait_hashes": [
-       [
-        2010801679
-       ],
-       [
-        3523296417
-       ]
-      ],
-      "parts": [
-       [
-        "Countermass",
-        "Quick Launch",
-        "Smart Drift Control"
-       ],
-       [
-        "High-Velocity Rounds",
-        "Impact Casing"
-       ]
-      ]
-     }
-    },
     "UTLY": {
      "Field Prep + Demolitionist": {
       "traits": [
@@ -39828,6 +41393,37 @@
        ],
        [
         2173046394
+       ]
+      ],
+      "parts": [
+       [
+        "Countermass",
+        "Quick Launch",
+        "Smart Drift Control"
+       ],
+       [
+        "High-Velocity Rounds",
+        "Impact Casing"
+       ]
+      ]
+     }
+    },
+    "ABTY": {
+     "Demolitionist + Adrenaline Junkie": {
+      "traits": [
+       [
+        "Demolitionist"
+       ],
+       [
+        "Adrenaline Junkie"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        3523296417
+       ],
+       [
+        11612903
        ]
       ],
       "parts": [
@@ -39986,6 +41582,7 @@
      "Overflow + Wellspring"
     ],
     "ELEM": [
+     "Incandescent + Aggregate Charge",
      "Incandescent + Elemental Honing"
     ]
    },
@@ -40097,6 +41694,35 @@
        ],
        [
         1089671869
+       ]
+      ],
+      "parts": [
+       [
+        "Countermass",
+        "Quick Launch",
+        "Smart Drift Control"
+       ],
+       [
+        "High-Velocity Rounds",
+        "Impact Casing"
+       ]
+      ]
+     },
+     "Incandescent + Aggregate Charge": {
+      "traits": [
+       [
+        "Incandescent"
+       ],
+       [
+        "Aggregate Charge"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        4293542123
+       ],
+       [
+        3764420437
        ]
       ],
       "parts": [
@@ -40273,6 +41899,9 @@
      "Perpetual Motion + Quickdraw",
      "Quickdraw + Moving Target"
     ],
+    "ELEM": [
+     "Incandescent + Aggregate Charge"
+    ],
     "UTLY": [
      "Perpetual Motion + Demolitionist"
     ]
@@ -40383,6 +42012,37 @@
        ],
        [
         706527188
+       ]
+      ],
+      "parts": [
+       [
+        "Countermass",
+        "Linear Compensator",
+        "Smart Drift Control"
+       ],
+       [
+        "High-Velocity Rounds",
+        "Impact Casing"
+       ]
+      ]
+     }
+    },
+    "ELEM": {
+     "Incandescent + Aggregate Charge": {
+      "traits": [
+       [
+        "Incandescent"
+       ],
+       [
+        "Aggregate Charge"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        4293542123
+       ],
+       [
+        3764420437
        ]
       ],
       "parts": [
@@ -40938,6 +42598,9 @@
     "PVP": [
      "Quickdraw + Danger Zone"
     ],
+    "ABTY": [
+     "Demolitionist + Adrenaline Junkie"
+    ],
     "UTLY": [
      "Field Prep + Thresh"
     ]
@@ -41019,6 +42682,37 @@
        ],
        [
         960810156
+       ]
+      ],
+      "parts": [
+       [
+        "Countermass",
+        "Linear Compensator",
+        "Smart Drift Control"
+       ],
+       [
+        "High-Velocity Rounds",
+        "Impact Casing"
+       ]
+      ]
+     }
+    },
+    "ABTY": {
+     "Demolitionist + Adrenaline Junkie": {
+      "traits": [
+       [
+        "Demolitionist"
+       ],
+       [
+        "Adrenaline Junkie"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        3523296417
+       ],
+       [
+        11612903
        ]
       ],
       "parts": [
@@ -44178,6 +45872,9 @@
     ],
     "ELEM": [
      "Rimestealer + Headstone"
+    ],
+    "ABTY": [
+     "Demolitionist + Adrenaline Junkie"
     ]
    },
    "targets": {
@@ -44229,6 +45926,38 @@
        ],
        [
         124408337
+       ]
+      ],
+      "parts": [
+       [
+        "Corkscrew Rifling",
+        "Hammer-Forged Rifling",
+        "Smallbore"
+       ],
+       [
+        "Accurized Rounds",
+        "Assault Mag",
+        "Ricochet Rounds"
+       ]
+      ]
+     }
+    },
+    "ABTY": {
+     "Demolitionist + Adrenaline Junkie": {
+      "traits": [
+       [
+        "Demolitionist"
+       ],
+       [
+        "Adrenaline Junkie"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        3523296417
+       ],
+       [
+        11612903
        ]
       ],
       "parts": [
@@ -44831,6 +46560,9 @@
     "PVP": [
      "Keep Away + Opening Shot",
      "Zen Moment + Opening Shot"
+    ],
+    "ABTY": [
+     "Demolitionist + Adrenaline Junkie"
     ]
    },
    "targets": {
@@ -44941,6 +46673,37 @@
        ],
        [
         47981717
+       ]
+      ],
+      "parts": [
+       [
+        "Fluted Barrel",
+        "Polygonal Rifling",
+        "Smallbore"
+       ],
+       [
+        "Drop Mag",
+        "Flared Magwell"
+       ]
+      ]
+     }
+    },
+    "ABTY": {
+     "Demolitionist + Adrenaline Junkie": {
+      "traits": [
+       [
+        "Demolitionist"
+       ],
+       [
+        "Adrenaline Junkie"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        3523296417
+       ],
+       [
+        11612903
        ]
       ],
       "parts": [
@@ -45821,6 +47584,10 @@
     ],
     "PVP": [
      "Perpetual Motion + Opening Shot"
+    ],
+    "ABTY": [
+     "Grave Robber + Pugilist",
+     "Proximity Power + One-Two Punch"
     ]
    },
    "targets": {
@@ -45902,6 +47669,68 @@
        ],
        [
         47981717
+       ]
+      ],
+      "parts": [
+       [
+        "Barrel Shroud",
+        "Smallbore",
+        "Smoothbore"
+       ],
+       [
+        "Accurized Rounds",
+        "Flared Magwell",
+        "Tactical Mag"
+       ]
+      ]
+     }
+    },
+    "ABTY": {
+     "Grave Robber + Pugilist": {
+      "traits": [
+       [
+        "Grave Robber"
+       ],
+       [
+        "Pugilist"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        1631667848
+       ],
+       [
+        691659142
+       ]
+      ],
+      "parts": [
+       [
+        "Barrel Shroud",
+        "Smallbore",
+        "Smoothbore"
+       ],
+       [
+        "Accurized Rounds",
+        "Flared Magwell",
+        "Tactical Mag"
+       ]
+      ]
+     },
+     "Proximity Power + One-Two Punch": {
+      "traits": [
+       [
+        "Proximity Power"
+       ],
+       [
+        "One-Two Punch"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        4190679284
+       ],
+       [
+        2679249093
        ]
       ],
       "parts": [
@@ -48133,6 +49962,7 @@
      "Rimestealer + Crystalline Corpsebloom"
     ],
     "ABTY": [
+     "Proximity Power + One-Two Punch",
      "Pugilist + One-Two Punch",
      "Pugilist + Trench Barrel"
     ]
@@ -48327,6 +50157,36 @@
      }
     },
     "ABTY": {
+     "Proximity Power + One-Two Punch": {
+      "traits": [
+       [
+        "Proximity Power"
+       ],
+       [
+        "One-Two Punch"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        4190679284
+       ],
+       [
+        2679249093
+       ]
+      ],
+      "parts": [
+       [
+        "Barrel Shroud",
+        "Smallbore",
+        "Smoothbore"
+       ],
+       [
+        "Accurized Rounds",
+        "Flared Magwell",
+        "Tactical Mag"
+       ]
+      ]
+     },
      "Pugilist + One-Two Punch": {
       "traits": [
        [
@@ -48416,6 +50276,7 @@
     ],
     "ABTY": [
      "Pugilist + One-Two Punch",
+     "Pugilist + Swashbuckler",
      "Pugilist + Trench Barrel"
     ]
    },
@@ -48650,6 +50511,36 @@
        ],
        [
         2679249093
+       ]
+      ],
+      "parts": [
+       [
+        "Barrel Shroud",
+        "Smallbore",
+        "Smoothbore"
+       ],
+       [
+        "Accurized Rounds",
+        "Flared Magwell",
+        "Tactical Mag"
+       ]
+      ]
+     },
+     "Pugilist + Swashbuckler": {
+      "traits": [
+       [
+        "Pugilist"
+       ],
+       [
+        "Swashbuckler"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        691659142
+       ],
+       [
+        4082225868
        ]
       ],
       "parts": [
@@ -48929,11 +50820,14 @@
      "Threat Detector + Opening Shot"
     ],
     "ELEM": [
+     "Loose Change + Destabilizing Rounds",
+     "Loose Change + Withering Gaze",
      "Repulsor Brace + Destabilizing Rounds",
      "Repulsor Brace + Withering Gaze"
     ],
     "ABTY": [
      "Pugilist + One-Two Punch",
+     "Pugilist + Swashbuckler",
      "Pugilist + Trench Barrel"
     ]
    },
@@ -49033,6 +50927,36 @@
        ]
       ]
      },
+     "Loose Change + Destabilizing Rounds": {
+      "traits": [
+       [
+        "Loose Change"
+       ],
+       [
+        "Destabilizing Rounds"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        1119449540
+       ],
+       [
+        2048641572
+       ]
+      ],
+      "parts": [
+       [
+        "Barrel Shroud",
+        "Smallbore",
+        "Smoothbore"
+       ],
+       [
+        "Accurized Rounds",
+        "Assault Mag",
+        "Tactical Mag"
+       ]
+      ]
+     },
      "Repulsor Brace + Withering Gaze": {
       "traits": [
        [
@@ -49045,6 +50969,36 @@
       "trait_hashes": [
        [
         776531651
+       ],
+       [
+        1134488199
+       ]
+      ],
+      "parts": [
+       [
+        "Barrel Shroud",
+        "Smallbore",
+        "Smoothbore"
+       ],
+       [
+        "Accurized Rounds",
+        "Assault Mag",
+        "Tactical Mag"
+       ]
+      ]
+     },
+     "Loose Change + Withering Gaze": {
+      "traits": [
+       [
+        "Loose Change"
+       ],
+       [
+        "Withering Gaze"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        1119449540
        ],
        [
         1134488199
@@ -49124,6 +51078,36 @@
         "Tactical Mag"
        ]
       ]
+     },
+     "Pugilist + Swashbuckler": {
+      "traits": [
+       [
+        "Pugilist"
+       ],
+       [
+        "Swashbuckler"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        691659142
+       ],
+       [
+        4082225868
+       ]
+      ],
+      "parts": [
+       [
+        "Barrel Shroud",
+        "Smallbore",
+        "Smoothbore"
+       ],
+       [
+        "Accurized Rounds",
+        "Assault Mag",
+        "Tactical Mag"
+       ]
+      ]
      }
     }
    }
@@ -49153,6 +51137,8 @@
      "Lead from Gold + Demolitionist"
     ],
     "ELEM": [
+     "Loose Change + Destabilizing Rounds",
+     "Loose Change + Withering Gaze",
      "Repulsor Brace + Destabilizing Rounds",
      "Repulsor Brace + Withering Gaze"
     ]
@@ -49315,6 +51301,36 @@
        ]
       ]
      },
+     "Loose Change + Destabilizing Rounds": {
+      "traits": [
+       [
+        "Loose Change"
+       ],
+       [
+        "Destabilizing Rounds"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        1119449540
+       ],
+       [
+        2048641572
+       ]
+      ],
+      "parts": [
+       [
+        "Barrel Shroud",
+        "Corkscrew Rifling",
+        "Smoothbore"
+       ],
+       [
+        "Flared Magwell",
+        "Light Mag",
+        "Tactical Mag"
+       ]
+      ]
+     },
      "Repulsor Brace + Withering Gaze": {
       "traits": [
        [
@@ -49327,6 +51343,36 @@
       "trait_hashes": [
        [
         776531651
+       ],
+       [
+        1134488199
+       ]
+      ],
+      "parts": [
+       [
+        "Barrel Shroud",
+        "Corkscrew Rifling",
+        "Smoothbore"
+       ],
+       [
+        "Flared Magwell",
+        "Light Mag",
+        "Tactical Mag"
+       ]
+      ]
+     },
+     "Loose Change + Withering Gaze": {
+      "traits": [
+       [
+        "Loose Change"
+       ],
+       [
+        "Withering Gaze"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        1119449540
        ],
        [
         1134488199
@@ -49372,6 +51418,9 @@
     "UTLY": [
      "Auto-Loading Holster + Thresh",
      "Dual Loader + Thresh"
+    ],
+    "ELEM": [
+     "Loose Change + Destabilizing Rounds"
     ],
     "ABTY": [
      "Pugilist + Swashbuckler",
@@ -49519,6 +51568,38 @@
        ],
        [
         2726471870
+       ]
+      ],
+      "parts": [
+       [
+        "Barrel Shroud",
+        "Smallbore",
+        "Smoothbore"
+       ],
+       [
+        "Accurized Rounds",
+        "Assault Mag",
+        "Tactical Mag"
+       ]
+      ]
+     }
+    },
+    "ELEM": {
+     "Loose Change + Destabilizing Rounds": {
+      "traits": [
+       [
+        "Loose Change"
+       ],
+       [
+        "Destabilizing Rounds"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        1119449540
+       ],
+       [
+        2048641572
        ]
       ],
       "parts": [
@@ -50149,9 +52230,12 @@
     ],
     "ELEM": [
      "Elemental Capacitor + Hatchling",
+     "Slice + Aggregate Charge",
      "Slice + Hatchling"
     ],
     "ABTY": [
+     "Demolitionist + Golden Tricorn",
+     "Pugilist + Golden Tricorn",
      "Pugilist + One-Two Punch"
     ]
    },
@@ -50280,9 +52364,99 @@
         "Tactical Mag"
        ]
       ]
+     },
+     "Slice + Aggregate Charge": {
+      "traits": [
+       [
+        "Slice"
+       ],
+       [
+        "Aggregate Charge"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        923806249
+       ],
+       [
+        3764420437
+       ]
+      ],
+      "parts": [
+       [
+        "Barrel Shroud",
+        "Smallbore",
+        "Smoothbore"
+       ],
+       [
+        "Accurized Rounds",
+        "Assault Mag",
+        "Tactical Mag"
+       ]
+      ]
      }
     },
     "ABTY": {
+     "Demolitionist + Golden Tricorn": {
+      "traits": [
+       [
+        "Demolitionist"
+       ],
+       [
+        "Golden Tricorn"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        3523296417
+       ],
+       [
+        2610012052
+       ]
+      ],
+      "parts": [
+       [
+        "Barrel Shroud",
+        "Smallbore",
+        "Smoothbore"
+       ],
+       [
+        "Accurized Rounds",
+        "Assault Mag",
+        "Tactical Mag"
+       ]
+      ]
+     },
+     "Pugilist + Golden Tricorn": {
+      "traits": [
+       [
+        "Pugilist"
+       ],
+       [
+        "Golden Tricorn"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        691659142
+       ],
+       [
+        2610012052
+       ]
+      ],
+      "parts": [
+       [
+        "Barrel Shroud",
+        "Smallbore",
+        "Smoothbore"
+       ],
+       [
+        "Accurized Rounds",
+        "Assault Mag",
+        "Tactical Mag"
+       ]
+      ]
+     },
      "Pugilist + One-Two Punch": {
       "traits": [
        [
@@ -50561,6 +52735,10 @@
     "PVP": [
      "Perpetual Motion + Opening Shot",
      "Slideshot + Closing Time"
+    ],
+    "ABTY": [
+     "Demolitionist + Adrenaline Junkie",
+     "Demolitionist + Golden Tricorn"
     ]
    },
    "targets": {
@@ -50702,6 +52880,68 @@
        ],
        [
         1194056669
+       ]
+      ],
+      "parts": [
+       [
+        "Fluted Barrel",
+        "Polygonal Rifling",
+        "Smallbore"
+       ],
+       [
+        "Assault Mag",
+        "Flared Magwell",
+        "Tactical Mag"
+       ]
+      ]
+     }
+    },
+    "ABTY": {
+     "Demolitionist + Golden Tricorn": {
+      "traits": [
+       [
+        "Demolitionist"
+       ],
+       [
+        "Golden Tricorn"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        3523296417
+       ],
+       [
+        2610012052
+       ]
+      ],
+      "parts": [
+       [
+        "Fluted Barrel",
+        "Polygonal Rifling",
+        "Smallbore"
+       ],
+       [
+        "Assault Mag",
+        "Flared Magwell",
+        "Tactical Mag"
+       ]
+      ]
+     },
+     "Demolitionist + Adrenaline Junkie": {
+      "traits": [
+       [
+        "Demolitionist"
+       ],
+       [
+        "Adrenaline Junkie"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        3523296417
+       ],
+       [
+        11612903
        ]
       ],
       "parts": [
@@ -50953,6 +53193,7 @@
      "Eddy Current + Voltshot"
     ],
     "ABTY": [
+     "Demolitionist + Adrenaline Junkie",
      "Demolitionist + Desperate Measures",
      "Offhand Strike + Swashbuckler"
     ]
@@ -51130,6 +53371,36 @@
        ],
        [
         2109543898
+       ]
+      ],
+      "parts": [
+       [
+        "Corkscrew Rifling",
+        "Hammer-Forged Rifling",
+        "Smallbore"
+       ],
+       [
+        "Accurized Rounds",
+        "Ricochet Rounds",
+        "Tactical Mag"
+       ]
+      ]
+     },
+     "Demolitionist + Adrenaline Junkie": {
+      "traits": [
+       [
+        "Demolitionist"
+       ],
+       [
+        "Adrenaline Junkie"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        3523296417
+       ],
+       [
+        11612903
        ]
       ],
       "parts": [
@@ -51377,12 +53648,14 @@
     "PVP": [
      "Threat Detector + Quickdraw"
     ],
+    "ABTY": [
+     "Demolitionist + Adrenaline Junkie",
+     "Demolitionist + Desperate Measures",
+     "Demolitionist + Osmosis",
+     "Pugilist + Swashbuckler"
+    ],
     "ELEM": [
      "Slice + Hatchling"
-    ],
-    "ABTY": [
-     "Demolitionist + Desperate Measures",
-     "Pugilist + Swashbuckler"
     ]
    },
    "targets": {
@@ -51477,22 +53750,22 @@
       ]
      }
     },
-    "ELEM": {
-     "Slice + Hatchling": {
+    "ABTY": {
+     "Demolitionist + Osmosis": {
       "traits": [
        [
-        "Slice"
+        "Demolitionist"
        ],
        [
-        "Hatchling"
+        "Osmosis"
        ]
       ],
       "trait_hashes": [
        [
-        923806249
+        3523296417
        ],
        [
-        831391274
+        1774574192
        ]
       ],
       "parts": [
@@ -51506,9 +53779,7 @@
         "Flared Magwell"
        ]
       ]
-     }
-    },
-    "ABTY": {
+     },
      "Demolitionist + Desperate Measures": {
       "traits": [
        [
@@ -51538,6 +53809,35 @@
        ]
       ]
      },
+     "Demolitionist + Adrenaline Junkie": {
+      "traits": [
+       [
+        "Demolitionist"
+       ],
+       [
+        "Adrenaline Junkie"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        3523296417
+       ],
+       [
+        11612903
+       ]
+      ],
+      "parts": [
+       [
+        "Arrowhead Brake",
+        "Corkscrew Rifling",
+        "Fluted Barrel"
+       ],
+       [
+        "Drop Mag",
+        "Flared Magwell"
+       ]
+      ]
+     },
      "Pugilist + Swashbuckler": {
       "traits": [
        [
@@ -51553,6 +53853,37 @@
        ],
        [
         4082225868
+       ]
+      ],
+      "parts": [
+       [
+        "Arrowhead Brake",
+        "Corkscrew Rifling",
+        "Fluted Barrel"
+       ],
+       [
+        "Drop Mag",
+        "Flared Magwell"
+       ]
+      ]
+     }
+    },
+    "ELEM": {
+     "Slice + Hatchling": {
+      "traits": [
+       [
+        "Slice"
+       ],
+       [
+        "Hatchling"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        923806249
+       ],
+       [
+        831391274
        ]
       ],
       "parts": [
@@ -52019,7 +54350,9 @@
     ],
     "ELEM": [
      "Heal Clip + Burning Ambition",
-     "Heal Clip + Incandescent"
+     "Heal Clip + Incandescent",
+     "Loose Change + Burning Ambition",
+     "Loose Change + Incandescent"
     ]
    },
    "targets": {
@@ -52202,6 +54535,64 @@
      }
     },
     "ELEM": {
+     "Loose Change + Incandescent": {
+      "traits": [
+       [
+        "Loose Change"
+       ],
+       [
+        "Incandescent"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        1119449540
+       ],
+       [
+        4293542123
+       ]
+      ],
+      "parts": [
+       [
+        "Corkscrew Rifling",
+        "Hammer-Forged Rifling",
+        "Smallbore"
+       ],
+       [
+        "Drop Mag",
+        "Flared Magwell"
+       ]
+      ]
+     },
+     "Loose Change + Burning Ambition": {
+      "traits": [
+       [
+        "Loose Change"
+       ],
+       [
+        "Burning Ambition"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        1119449540
+       ],
+       [
+        2890807135
+       ]
+      ],
+      "parts": [
+       [
+        "Corkscrew Rifling",
+        "Hammer-Forged Rifling",
+        "Smallbore"
+       ],
+       [
+        "Drop Mag",
+        "Flared Magwell"
+       ]
+      ]
+     },
      "Heal Clip + Incandescent": {
       "traits": [
        [
@@ -52674,7 +55065,11 @@
      "Tap the Trigger + Headseeker"
     ],
     "ABTY": [
+     "Demolitionist + Adrenaline Junkie",
      "Demolitionist + Desperate Measures"
+    ],
+    "ELEM": [
+     "Voltshot + Loose Change"
     ]
    },
    "targets": {
@@ -52799,6 +55194,35 @@
      }
     },
     "ABTY": {
+     "Demolitionist + Adrenaline Junkie": {
+      "traits": [
+       [
+        "Demolitionist"
+       ],
+       [
+        "Adrenaline Junkie"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        3523296417
+       ],
+       [
+        11612903
+       ]
+      ],
+      "parts": [
+       [
+        "Arrowhead Brake",
+        "Corkscrew Rifling",
+        "Fluted Barrel"
+       ],
+       [
+        "Drop Mag",
+        "Flared Magwell"
+       ]
+      ]
+     },
      "Demolitionist + Desperate Measures": {
       "traits": [
        [
@@ -52814,6 +55238,37 @@
        ],
        [
         2109543898
+       ]
+      ],
+      "parts": [
+       [
+        "Arrowhead Brake",
+        "Corkscrew Rifling",
+        "Fluted Barrel"
+       ],
+       [
+        "Drop Mag",
+        "Flared Magwell"
+       ]
+      ]
+     }
+    },
+    "ELEM": {
+     "Voltshot + Loose Change": {
+      "traits": [
+       [
+        "Voltshot"
+       ],
+       [
+        "Loose Change"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        2173046394
+       ],
+       [
+        1119449540
        ]
       ],
       "parts": [
@@ -52852,6 +55307,9 @@
     ],
     "ELEM": [
      "Heal Clip + Incandescent"
+    ],
+    "ABTY": [
+     "Demolitionist + Adrenaline Junkie"
     ]
    },
    "targets": {
@@ -52950,6 +55408,38 @@
        ]
       ]
      }
+    },
+    "ABTY": {
+     "Demolitionist + Adrenaline Junkie": {
+      "traits": [
+       [
+        "Demolitionist"
+       ],
+       [
+        "Adrenaline Junkie"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        3523296417
+       ],
+       [
+        11612903
+       ]
+      ],
+      "parts": [
+       [
+        "Corkscrew Rifling",
+        "Hammer-Forged Rifling",
+        "Smallbore"
+       ],
+       [
+        "Accurized Rounds",
+        "Assault Mag",
+        "Ricochet Rounds"
+       ]
+      ]
+     }
     }
    }
   },
@@ -52972,9 +55462,6 @@
     ],
     "PVP": [
      "Slideways + Snapshot Sights"
-    ],
-    "ABTY": [
-     "Ambitious Assassin + Demolitionist"
     ],
     "UTLY": [
      "Slideways + Wellspring"
@@ -53073,37 +55560,6 @@
       ]
      }
     },
-    "ABTY": {
-     "Ambitious Assassin + Demolitionist": {
-      "traits": [
-       [
-        "Ambitious Assassin"
-       ],
-       [
-        "Demolitionist"
-       ]
-      ],
-      "trait_hashes": [
-       [
-        2010801679
-       ],
-       [
-        3523296417
-       ]
-      ],
-      "parts": [
-       [
-        "Corkscrew Rifling",
-        "Hammer-Forged Rifling",
-        "Smallbore"
-       ],
-       [
-        "Drop Mag",
-        "Flared Magwell"
-       ]
-      ]
-     }
-    },
     "UTLY": {
      "Slideways + Wellspring": {
       "traits": [
@@ -53154,11 +55610,12 @@
      "Beacon Rounds + Voltshot",
      "Deconstruct + Voltshot"
     ],
+    "ELEM": [
+     "Loose Change + Voltshot",
+     "Trickle Charge + Rolling Storm"
+    ],
     "UTLY": [
      "Enlightened Action + Attrition Orbs"
-    ],
-    "ELEM": [
-     "Trickle Charge + Rolling Storm"
     ]
    },
    "targets": {
@@ -53224,22 +55681,52 @@
       ]
      }
     },
-    "UTLY": {
-     "Enlightened Action + Attrition Orbs": {
+    "ELEM": {
+     "Loose Change + Voltshot": {
       "traits": [
        [
-        "Enlightened Action"
+        "Loose Change"
        ],
        [
-        "Attrition Orbs"
+        "Voltshot"
        ]
       ],
       "trait_hashes": [
        [
-        3828510309
+        1119449540
        ],
        [
-        243981275
+        2173046394
+       ]
+      ],
+      "parts": [
+       [
+        "Countermass",
+        "Linear Compensator",
+        "Smart Drift Control"
+       ],
+       [
+        "Flared Magwell",
+        "High-Velocity Rounds",
+        "Tactical Mag"
+       ]
+      ]
+     },
+     "Trickle Charge + Rolling Storm": {
+      "traits": [
+       [
+        "Trickle Charge"
+       ],
+       [
+        "Rolling Storm"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        1115162408
+       ],
+       [
+        3218042543
        ]
       ],
       "parts": [
@@ -53256,22 +55743,22 @@
       ]
      }
     },
-    "ELEM": {
-     "Trickle Charge + Rolling Storm": {
+    "UTLY": {
+     "Enlightened Action + Attrition Orbs": {
       "traits": [
        [
-        "Trickle Charge"
+        "Enlightened Action"
        ],
        [
-        "Rolling Storm"
+        "Attrition Orbs"
        ]
       ],
       "trait_hashes": [
        [
-        1115162408
+        3828510309
        ],
        [
-        3218042543
+        243981275
        ]
       ],
       "parts": [
@@ -54199,6 +56686,9 @@
     ],
     "ELEM": [
      "Heal Clip + Incandescent"
+    ],
+    "ABTY": [
+     "Demolitionist + Adrenaline Junkie"
     ]
    },
    "targets": {
@@ -54354,6 +56844,37 @@
        ]
       ]
      }
+    },
+    "ABTY": {
+     "Demolitionist + Adrenaline Junkie": {
+      "traits": [
+       [
+        "Demolitionist"
+       ],
+       [
+        "Adrenaline Junkie"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        3523296417
+       ],
+       [
+        11612903
+       ]
+      ],
+      "parts": [
+       [
+        "Corkscrew Rifling",
+        "Hammer-Forged Rifling",
+        "Smallbore"
+       ],
+       [
+        "Drop Mag",
+        "Flared Magwell"
+       ]
+      ]
+     }
     }
    }
   },
@@ -54490,11 +57011,13 @@
      "Stats for All + One for All"
     ],
     "ELEM": [
+     "Slice + Aggregate Charge",
      "Slice + Hatchling"
     ],
     "ABTY": [
+     "Demolitionist + Adrenaline Junkie",
      "Demolitionist + Desperate Measures",
-     "Strategist + Golden Tricorn"
+     "Demolitionist + Golden Tricorn"
     ]
    },
    "targets": {
@@ -54560,13 +57083,43 @@
         "Tactical Mag"
        ]
       ]
+     },
+     "Slice + Aggregate Charge": {
+      "traits": [
+       [
+        "Slice"
+       ],
+       [
+        "Aggregate Charge"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        923806249
+       ],
+       [
+        3764420437
+       ]
+      ],
+      "parts": [
+       [
+        "Countermass",
+        "Linear Compensator",
+        "Smart Drift Control"
+       ],
+       [
+        "Appended Mag",
+        "Flared Magwell",
+        "Tactical Mag"
+       ]
+      ]
      }
     },
     "ABTY": {
-     "Strategist + Golden Tricorn": {
+     "Demolitionist + Golden Tricorn": {
       "traits": [
        [
-        "Strategist"
+        "Demolitionist"
        ],
        [
         "Golden Tricorn"
@@ -54574,7 +57127,7 @@
       ],
       "trait_hashes": [
        [
-        880644845
+        3523296417
        ],
        [
         2610012052
@@ -54608,6 +57161,36 @@
        ],
        [
         2109543898
+       ]
+      ],
+      "parts": [
+       [
+        "Countermass",
+        "Linear Compensator",
+        "Smart Drift Control"
+       ],
+       [
+        "Appended Mag",
+        "Flared Magwell",
+        "Tactical Mag"
+       ]
+      ]
+     },
+     "Demolitionist + Adrenaline Junkie": {
+      "traits": [
+       [
+        "Demolitionist"
+       ],
+       [
+        "Adrenaline Junkie"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        3523296417
+       ],
+       [
+        11612903
        ]
       ],
       "parts": [
@@ -54910,6 +57493,9 @@
    "picks": {
     "PVE": [
      "Deconstruct + Bait and Switch"
+    ],
+    "ELEM": [
+     "Loose Change + Chill Clip"
     ]
    },
    "targets": {
@@ -54929,6 +57515,38 @@
        ],
        [
         3078487919
+       ]
+      ],
+      "parts": [
+       [
+        "Countermass",
+        "Linear Compensator",
+        "Smart Drift Control"
+       ],
+       [
+        "Flared Magwell",
+        "High-Velocity Rounds",
+        "Tactical Mag"
+       ]
+      ]
+     }
+    },
+    "ELEM": {
+     "Loose Change + Chill Clip": {
+      "traits": [
+       [
+        "Loose Change"
+       ],
+       [
+        "Chill Clip"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        1119449540
+       ],
+       [
+        2978966579
        ]
       ],
       "parts": [
@@ -55961,8 +58579,10 @@
      "Opening Shot + Moving Target"
     ],
     "ELEM": [
+     "Destabilizing Rounds + Aggregate Charge",
      "Destabilizing Rounds + Elemental Capacitor",
-     "Destabilizing Rounds + Elemental Honing"
+     "Destabilizing Rounds + Elemental Honing",
+     "Withering Gaze + Aggregate Charge"
     ],
     "UTLY": [
      "Attrition Orbs + Fourth Time's the Charm"
@@ -56064,6 +58684,36 @@
        ]
       ]
      },
+     "Destabilizing Rounds + Aggregate Charge": {
+      "traits": [
+       [
+        "Destabilizing Rounds"
+       ],
+       [
+        "Aggregate Charge"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        2048641572
+       ],
+       [
+        3764420437
+       ]
+      ],
+      "parts": [
+       [
+        "Fluted Barrel",
+        "Polygonal Rifling",
+        "Smallbore"
+       ],
+       [
+        "Appended Mag",
+        "Flared Magwell",
+        "Tactical Mag"
+       ]
+      ]
+     },
      "Destabilizing Rounds + Elemental Capacitor": {
       "traits": [
        [
@@ -56079,6 +58729,36 @@
        ],
        [
         3511092054
+       ]
+      ],
+      "parts": [
+       [
+        "Fluted Barrel",
+        "Polygonal Rifling",
+        "Smallbore"
+       ],
+       [
+        "Appended Mag",
+        "Flared Magwell",
+        "Tactical Mag"
+       ]
+      ]
+     },
+     "Withering Gaze + Aggregate Charge": {
+      "traits": [
+       [
+        "Withering Gaze"
+       ],
+       [
+        "Aggregate Charge"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        1134488199
+       ],
+       [
+        3764420437
        ]
       ],
       "parts": [
@@ -56150,9 +58830,6 @@
     "PVP": [
      "Moving Target + Opening Shot",
      "Moving Target + Snapshot Sights"
-    ],
-    "ABTY": [
-     "Ambitious Assassin + Demolitionist"
     ],
     "UTLY": [
      "Lead from Gold + Wellspring"
@@ -56267,38 +58944,6 @@
        ],
        [
         957782887
-       ]
-      ],
-      "parts": [
-       [
-        "Arrowhead Brake",
-        "Corkscrew Rifling",
-        "Fluted Barrel"
-       ],
-       [
-        "Appended Mag",
-        "Flared Magwell",
-        "Tactical Mag"
-       ]
-      ]
-     }
-    },
-    "ABTY": {
-     "Ambitious Assassin + Demolitionist": {
-      "traits": [
-       [
-        "Ambitious Assassin"
-       ],
-       [
-        "Demolitionist"
-       ]
-      ],
-      "trait_hashes": [
-       [
-        2010801679
-       ],
-       [
-        3523296417
        ]
       ],
       "parts": [
@@ -56986,6 +59631,9 @@
     "ELEM": [
      "Clown Cartridge + Voltshot",
      "Eddy Current + Voltshot"
+    ],
+    "ABTY": [
+     "Demolitionist + Adrenaline Junkie"
     ]
    },
    "targets": {
@@ -57159,6 +59807,38 @@
        ],
        [
         2173046394
+       ]
+      ],
+      "parts": [
+       [
+        "Arrowhead Brake",
+        "Corkscrew Rifling",
+        "Fluted Barrel"
+       ],
+       [
+        "Appended Mag",
+        "Flared Magwell",
+        "Tactical Mag"
+       ]
+      ]
+     }
+    },
+    "ABTY": {
+     "Demolitionist + Adrenaline Junkie": {
+      "traits": [
+       [
+        "Demolitionist"
+       ],
+       [
+        "Adrenaline Junkie"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        3523296417
+       ],
+       [
+        11612903
        ]
       ],
       "parts": [
@@ -57367,7 +60047,8 @@
      "Elemental Capacitor + Elemental Honing",
      "Elemental Capacitor + Slice",
      "Hatchling + Elemental Honing",
-     "Hatchling + Slice"
+     "Hatchling + Slice",
+     "Loose Change + Slice"
     ],
     "UTLY": [
      "Reconstruction + Attrition Orbs"
@@ -57499,6 +60180,36 @@
      }
     },
     "ELEM": {
+     "Loose Change + Slice": {
+      "traits": [
+       [
+        "Loose Change"
+       ],
+       [
+        "Slice"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        1119449540
+       ],
+       [
+        923806249
+       ]
+      ],
+      "parts": [
+       [
+        "Corkscrew Rifling",
+        "Hammer-Forged Rifling",
+        "Smallbore"
+       ],
+       [
+        "Accurized Rounds",
+        "Flared Magwell",
+        "Tactical Mag"
+       ]
+      ]
+     },
      "Hatchling + Slice": {
       "traits": [
        [
@@ -58304,9 +61015,6 @@
      "Snapshot Sights + Eye of the Storm",
      "Snapshot Sights + Opening Shot"
     ],
-    "ABTY": [
-     "Ambitious Assassin + Demolitionist"
-    ],
     "UTLY": [
      "Field Prep + Auto-Loading Holster"
     ],
@@ -58486,38 +61194,6 @@
        ],
        [
         699525795
-       ]
-      ],
-      "parts": [
-       [
-        "Arrowhead Brake",
-        "Corkscrew Rifling",
-        "Fluted Barrel"
-       ],
-       [
-        "Flared Magwell",
-        "Ricochet Rounds",
-        "Tactical Mag"
-       ]
-      ]
-     }
-    },
-    "ABTY": {
-     "Ambitious Assassin + Demolitionist": {
-      "traits": [
-       [
-        "Ambitious Assassin"
-       ],
-       [
-        "Demolitionist"
-       ]
-      ],
-      "trait_hashes": [
-       [
-        2010801679
-       ],
-       [
-        3523296417
        ]
       ],
       "parts": [
@@ -58799,6 +61475,9 @@
     "PVP": [
      "Moving Target + Snapshot Sights"
     ],
+    "ABTY": [
+     "Demolitionist + Osmosis"
+    ],
     "UTLY": [
      "Lead from Gold + Thresh"
     ]
@@ -58882,6 +61561,38 @@
        ],
        [
         957782887
+       ]
+      ],
+      "parts": [
+       [
+        "Arrowhead Brake",
+        "Corkscrew Rifling",
+        "Fluted Barrel"
+       ],
+       [
+        "Accurized Rounds",
+        "Alloy Magazine",
+        "Tactical Mag"
+       ]
+      ]
+     }
+    },
+    "ABTY": {
+     "Demolitionist + Osmosis": {
+      "traits": [
+       [
+        "Demolitionist"
+       ],
+       [
+        "Osmosis"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        3523296417
+       ],
+       [
+        1774574192
        ]
       ],
       "parts": [
@@ -59126,9 +61837,6 @@
      "Closing Time + Snapshot Sights",
      "Rangefinder + Snapshot Sights"
     ],
-    "ABTY": [
-     "Ambitious Assassin + Demolitionist"
-    ],
     "UTLY": [
      "Lead from Gold + Fourth Time's the Charm"
     ]
@@ -59242,38 +61950,6 @@
        ],
        [
         957782887
-       ]
-      ],
-      "parts": [
-       [
-        "Fluted Barrel",
-        "Polygonal Rifling",
-        "Smallbore"
-       ],
-       [
-        "Appended Mag",
-        "Flared Magwell",
-        "Tactical Mag"
-       ]
-      ]
-     }
-    },
-    "ABTY": {
-     "Ambitious Assassin + Demolitionist": {
-      "traits": [
-       [
-        "Ambitious Assassin"
-       ],
-       [
-        "Demolitionist"
-       ]
-      ],
-      "trait_hashes": [
-       [
-        2010801679
-       ],
-       [
-        3523296417
        ]
       ],
       "parts": [
@@ -60264,6 +62940,9 @@
     ],
     "ELEM": [
      "Repulsor Brace + Destabilizing Rounds"
+    ],
+    "ABTY": [
+     "Demolitionist + Adrenaline Junkie"
     ]
    },
    "targets": {
@@ -60514,6 +63193,38 @@
        ]
       ]
      }
+    },
+    "ABTY": {
+     "Demolitionist + Adrenaline Junkie": {
+      "traits": [
+       [
+        "Demolitionist"
+       ],
+       [
+        "Adrenaline Junkie"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        3523296417
+       ],
+       [
+        11612903
+       ]
+      ],
+      "parts": [
+       [
+        "Corkscrew Rifling",
+        "Hammer-Forged Rifling",
+        "Smallbore"
+       ],
+       [
+        "Accurized Rounds",
+        "Ricochet Rounds",
+        "Tactical Mag"
+       ]
+      ]
+     }
     }
    }
   },
@@ -60537,6 +63248,9 @@
     ],
     "ELEM": [
      "Rimestealer + Crystalline Corpsebloom"
+    ],
+    "ABTY": [
+     "Grave Robber + Pugilist"
     ]
    },
    "targets": {
@@ -60620,6 +63334,38 @@
        ],
        [
         2922950962
+       ]
+      ],
+      "parts": [
+       [
+        "Corkscrew Rifling",
+        "Hammer-Forged Rifling",
+        "Smallbore"
+       ],
+       [
+        "Accurized Rounds",
+        "Assault Mag",
+        "Ricochet Rounds"
+       ]
+      ]
+     }
+    },
+    "ABTY": {
+     "Grave Robber + Pugilist": {
+      "traits": [
+       [
+        "Grave Robber"
+       ],
+       [
+        "Pugilist"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        1631667848
+       ],
+       [
+        691659142
        ]
       ],
       "parts": [
@@ -60858,9 +63604,6 @@
      "Quickdraw + Dynamic Sway Reduction",
      "Rangefinder + Target Lock"
     ],
-    "ABTY": [
-     "Ambitious Assassin + Demolitionist"
-    ],
     "UTLY": [
      "Slideways + Wellspring"
     ],
@@ -60975,37 +63718,6 @@
        ],
        [
         365154968
-       ]
-      ],
-      "parts": [
-       [
-        "Arrowhead Brake",
-        "Corkscrew Rifling",
-        "Fluted Barrel"
-       ],
-       [
-        "Drop Mag",
-        "Flared Magwell"
-       ]
-      ]
-     }
-    },
-    "ABTY": {
-     "Ambitious Assassin + Demolitionist": {
-      "traits": [
-       [
-        "Ambitious Assassin"
-       ],
-       [
-        "Demolitionist"
-       ]
-      ],
-      "trait_hashes": [
-       [
-        2010801679
-       ],
-       [
-        3523296417
        ]
       ],
       "parts": [
@@ -61837,7 +64549,9 @@
     ],
     "ELEM": [
      "Heal Clip + Burning Ambition",
-     "Heal Clip + Incandescent"
+     "Heal Clip + Incandescent",
+     "Loose Change + Burning Ambition",
+     "Loose Change + Incandescent"
     ]
    },
    "targets": {
@@ -61873,6 +64587,64 @@
      }
     },
     "ELEM": {
+     "Loose Change + Incandescent": {
+      "traits": [
+       [
+        "Loose Change"
+       ],
+       [
+        "Incandescent"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        1119449540
+       ],
+       [
+        4293542123
+       ]
+      ],
+      "parts": [
+       [
+        "Corkscrew Rifling",
+        "Hammer-Forged Rifling",
+        "Smallbore"
+       ],
+       [
+        "Drop Mag",
+        "Flared Magwell"
+       ]
+      ]
+     },
+     "Loose Change + Burning Ambition": {
+      "traits": [
+       [
+        "Loose Change"
+       ],
+       [
+        "Burning Ambition"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        1119449540
+       ],
+       [
+        2890807135
+       ]
+      ],
+      "parts": [
+       [
+        "Corkscrew Rifling",
+        "Hammer-Forged Rifling",
+        "Smallbore"
+       ],
+       [
+        "Drop Mag",
+        "Flared Magwell"
+       ]
+      ]
+     },
      "Heal Clip + Incandescent": {
       "traits": [
        [
@@ -62312,6 +65084,9 @@
     ],
     "PVP": [
      "Pugilist + Target Lock"
+    ],
+    "ELEM": [
+     "Loose Change + Jolting Feedback"
     ]
    },
    "targets": {
@@ -62376,6 +65151,37 @@
        ]
       ]
      }
+    },
+    "ELEM": {
+     "Loose Change + Jolting Feedback": {
+      "traits": [
+       [
+        "Loose Change"
+       ],
+       [
+        "Jolting Feedback"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        1119449540
+       ],
+       [
+        3966416502
+       ]
+      ],
+      "parts": [
+       [
+        "Arrowhead Brake",
+        "Corkscrew Rifling",
+        "Fluted Barrel"
+       ],
+       [
+        "Drop Mag",
+        "Flared Magwell"
+       ]
+      ]
+     }
     }
    }
   },
@@ -62400,7 +65206,12 @@
     "PVP": [
      "Moving Target + Rangefinder"
     ],
+    "ABTY": [
+     "Demolitionist + Adrenaline Junkie",
+     "Demolitionist + Golden Tricorn"
+    ],
     "ELEM": [
+     "Loose Change + Jolting Feedback",
      "Voltshot + Jolting Feedback"
     ]
    },
@@ -62496,7 +65307,96 @@
       ]
      }
     },
+    "ABTY": {
+     "Demolitionist + Golden Tricorn": {
+      "traits": [
+       [
+        "Demolitionist"
+       ],
+       [
+        "Golden Tricorn"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        3523296417
+       ],
+       [
+        2610012052
+       ]
+      ],
+      "parts": [
+       [
+        "Corkscrew Rifling",
+        "Hammer-Forged Rifling",
+        "Smallbore"
+       ],
+       [
+        "Drop Mag",
+        "Flared Magwell"
+       ]
+      ]
+     },
+     "Demolitionist + Adrenaline Junkie": {
+      "traits": [
+       [
+        "Demolitionist"
+       ],
+       [
+        "Adrenaline Junkie"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        3523296417
+       ],
+       [
+        11612903
+       ]
+      ],
+      "parts": [
+       [
+        "Corkscrew Rifling",
+        "Hammer-Forged Rifling",
+        "Smallbore"
+       ],
+       [
+        "Drop Mag",
+        "Flared Magwell"
+       ]
+      ]
+     }
+    },
     "ELEM": {
+     "Loose Change + Jolting Feedback": {
+      "traits": [
+       [
+        "Loose Change"
+       ],
+       [
+        "Jolting Feedback"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        1119449540
+       ],
+       [
+        3966416502
+       ]
+      ],
+      "parts": [
+       [
+        "Corkscrew Rifling",
+        "Hammer-Forged Rifling",
+        "Smallbore"
+       ],
+       [
+        "Drop Mag",
+        "Flared Magwell"
+       ]
+      ]
+     },
      "Voltshot + Jolting Feedback": {
       "traits": [
        [
@@ -63015,6 +65915,7 @@
     ],
     "ABTY": [
      "Demolitionist + Desperate Measures",
+     "Grave Robber + Pugilist",
      "Offhand Strike + Pugilist"
     ],
     "UTLY": [
@@ -63143,6 +66044,35 @@
      }
     },
     "ABTY": {
+     "Grave Robber + Pugilist": {
+      "traits": [
+       [
+        "Grave Robber"
+       ],
+       [
+        "Pugilist"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        1631667848
+       ],
+       [
+        691659142
+       ]
+      ],
+      "parts": [
+       [
+        "Corkscrew Rifling",
+        "Hammer-Forged Rifling",
+        "Smallbore"
+       ],
+       [
+        "Drop Mag",
+        "Flared Magwell"
+       ]
+      ]
+     },
      "Offhand Strike + Pugilist": {
       "traits": [
        [
@@ -63462,6 +66392,7 @@
      "Rimestealer + Crystalline Corpsebloom"
     ],
     "ABTY": [
+     "Demolitionist + Adrenaline Junkie",
      "Demolitionist + Desperate Measures"
     ],
     "UTLY": [
@@ -63578,6 +66509,35 @@
        ],
        [
         2109543898
+       ]
+      ],
+      "parts": [
+       [
+        "Fluted Barrel",
+        "Polygonal Rifling",
+        "Smallbore"
+       ],
+       [
+        "Drop Mag",
+        "Flared Magwell"
+       ]
+      ]
+     },
+     "Demolitionist + Adrenaline Junkie": {
+      "traits": [
+       [
+        "Demolitionist"
+       ],
+       [
+        "Adrenaline Junkie"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        3523296417
+       ],
+       [
+        11612903
        ]
       ],
       "parts": [
@@ -65223,6 +68183,9 @@
     ],
     "PVP": [
      "Moving Target + Rangefinder"
+    ],
+    "ABTY": [
+     "Demolitionist + Adrenaline Junkie"
     ]
    },
    "targets": {
@@ -65302,6 +68265,37 @@
        ],
        [
         2846385770
+       ]
+      ],
+      "parts": [
+       [
+        "Arrowhead Brake",
+        "Corkscrew Rifling",
+        "Fluted Barrel"
+       ],
+       [
+        "Drop Mag",
+        "Flared Magwell"
+       ]
+      ]
+     }
+    },
+    "ABTY": {
+     "Demolitionist + Adrenaline Junkie": {
+      "traits": [
+       [
+        "Demolitionist"
+       ],
+       [
+        "Adrenaline Junkie"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        3523296417
+       ],
+       [
+        11612903
        ]
       ],
       "parts": [
@@ -66047,6 +69041,7 @@
      "Proximity Power + Whirlwind Blade"
     ],
     "ELEM": [
+     "Rimestealer + Cold Steel",
      "Rimestealer + Elemental Honing"
     ]
    },
@@ -66106,6 +69101,32 @@
      }
     },
     "ELEM": {
+     "Rimestealer + Cold Steel": {
+      "traits": [
+       [
+        "Rimestealer"
+       ],
+       [
+        "Cold Steel"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        1955165503
+       ],
+       [
+        3650930298
+       ]
+      ],
+      "parts": [
+       [
+        "Tempered Edge"
+       ],
+       [
+        "Enduring Guard"
+       ]
+      ]
+     },
      "Rimestealer + Elemental Honing": {
       "traits": [
        [
@@ -66426,6 +69447,9 @@
      "Slice + Elemental Honing",
      "Slice + Hatchling"
     ],
+    "ABTY": [
+     "Demolitionist + Golden Tricorn"
+    ],
     "UTLY": [
      "Demolitionist + Attrition Orbs",
      "Impromptu Ammunition + Attrition Orbs"
@@ -66528,6 +69552,34 @@
        ],
        [
         1089671869
+       ]
+      ],
+      "parts": [
+       [
+        "Tempered Edge"
+       ],
+       [
+        "Enduring Guard"
+       ]
+      ]
+     }
+    },
+    "ABTY": {
+     "Demolitionist + Golden Tricorn": {
+      "traits": [
+       [
+        "Demolitionist"
+       ],
+       [
+        "Golden Tricorn"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        3523296417
+       ],
+       [
+        2610012052
        ]
       ],
       "parts": [
@@ -67835,6 +70887,7 @@
      "Duelist's Trance + Incandescent"
     ],
     "ELEM": [
+     "Burning Ambition + Aggregate Charge",
      "Burning Ambition + Incandescent"
     ]
    },
@@ -67893,6 +70946,32 @@
         "Enduring Guard"
        ]
       ]
+     },
+     "Burning Ambition + Aggregate Charge": {
+      "traits": [
+       [
+        "Burning Ambition"
+       ],
+       [
+        "Aggregate Charge"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        2890807135
+       ],
+       [
+        3764420437
+       ]
+      ],
+      "parts": [
+       [
+        "Tempered Edge"
+       ],
+       [
+        "Enduring Guard"
+       ]
+      ]
      }
     }
    }
@@ -67918,6 +70997,9 @@
     ],
     "UTLY": [
      "Attrition Orbs + Demolitionist"
+    ],
+    "ELEM": [
+     "Rimestealer + Cold Steel"
     ]
    },
    "targets": {
@@ -67991,6 +71073,34 @@
        ],
        [
         3523296417
+       ]
+      ],
+      "parts": [
+       [
+        "Tempered Edge"
+       ],
+       [
+        "Enduring Guard"
+       ]
+      ]
+     }
+    },
+    "ELEM": {
+     "Rimestealer + Cold Steel": {
+      "traits": [
+       [
+        "Rimestealer"
+       ],
+       [
+        "Cold Steel"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        1955165503
+       ],
+       [
+        3650930298
        ]
       ],
       "parts": [

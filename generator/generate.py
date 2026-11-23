@@ -4,7 +4,7 @@ from rules import *
 
 I = json.load(open('../items.json'))
 D = json.load(open('pools.json'))
-VERSION = 'v2.20'
+VERSION = 'v2.21'
 PRIORITY = ['PVE','PVP','ELEM','ABTY','UTLY','JKPT']  # Paul's tie order (2026-10-25); also note tag order
 DMG = {1:'kinetic',2:'arc',3:'solar',4:'void',6:'stasis',7:'strand'}
 PARTCATS = {'barrels','magazines','tubes','magazines_gl','batteries','blades','guards','bowstrings','arrows',
@@ -88,6 +88,7 @@ def choose(w):
         fs = frozenset([a['n'],b['n']])
         if fs in CHAINSET: el.append((100+g(a['n'],1)+g(b['n'],1),a,b))
         elif elem_ok(a['n'],wel) and elem_ok(b['n'],wel): el.append((g(a['n'],1)+g(b['n'],1),a,b))
+        elif fs in WEAK_CHAINS: el.append((g(a['n'],1)+g(b['n'],1),a,b))
     if el: res['ELEM'] = [(a,b) for s,a,b in sorted(el, key=lambda x:-x[0])[:4]]
     # ABTY: same family or gen->payoff, cap 2
     ab = []
@@ -95,7 +96,7 @@ def choose(w):
         fs = frozenset([a['n'],b['n']]); fa, fb = FAMILY.get(a['n']), FAMILY.get(b['n'])
         if fs in ABTY_PAIRS or (fa and fa == fb and fa != 'gen'):
             ab.append((g(a['n'],1)+g(b['n'],1),a,b))
-    if ab: res['ABTY'] = [(a,b) for s,a,b in sorted(ab, key=lambda x:-x[0])[:2]]
+    if ab: res['ABTY'] = [(a,b) for s,a,b in sorted(ab, key=lambda x:-x[0])[:3]]  # cap 3 (2026-11-23): new loops shouldn't displace existing pairs
     for cat, prs in OVERRIDES.get(w['name'], {}).items():
         for x, y in prs:
             for a, b in P:

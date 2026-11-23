@@ -89,6 +89,7 @@ ELEM = {
  'Headstone':'stasis','Crystalline Corpsebloom':'stasis','Rimestealer':'stasis','Chill Clip':'stasis',
  'Hatchling':'strand','Slice':'strand','Tear':'strand','Silkbound Slayer':'strand','Meganeura':'strand',
  'Elemental Honing':'any','Sympathetic Arsenal':'any','Elemental Capacitor':'any','Firefly':'solar',
+ 'Cold Steel':'stasis',  # 2026-11-23: sword slow applier (Compendium)
 }
 CHAINS = [  # (applier, consumer) 2a, either column
  ('Destabilizing Rounds','Repulsor Brace'),('Demoralize','Repulsor Brace'),('Withering Gaze','Repulsor Brace'),  # Paul 2026-11-07: weaken applier -> void-debuff payoff
@@ -96,18 +97,29 @@ CHAINS = [  # (applier, consumer) 2a, either column
  ('Crystalline Corpsebloom','Rimestealer'),('Incandescent','Burning Ambition'),('Rolling Storm','Trickle Charge'),
  ('Outlaw','Voltshot'),('Slideshot','Voltshot'),('Grave Robber','Voltshot'),('Clown Cartridge','Voltshot'),
  ('Jolting Feedback','Collective Action'),('Voltshot','Collective Action'),('Heal Clip','Firefly'),
-]
+ ('Cold Steel','Rimestealer'),  # Paul 2026-11-23: light x40 + heavy x60 Slow freezes; frozen kill -> Frost Armor (Compendium)
+] + [(a,'Loose Change') for a in ('Voltshot','Jolting Feedback','Incandescent','Burning Ambition','Destabilizing Rounds',
+      'Demoralize','Withering Gaze','Chill Clip','Cold Steel','Slice','Tear')]  # Paul 2026-11-23: inflicting a debuff triggers Loose Change (Compendium)
 CHAINSET = {frozenset(c) for c in CHAINS}
+# Weak chains: a real applier -> payoff link scored like a 2b pair (no chain bonus). Partners limited to appliers.
+# Paul 2026-11-23: Aggregate Charge pays off vs elementally-debuffed targets; one debuff = 10-11% (Compendium).
+WEAK_CHAINS = {frozenset((a,'Aggregate Charge')) for a in ('Voltshot','Jolting Feedback','Incandescent','Burning Ambition',
+    'Destabilizing Rounds','Demoralize','Withering Gaze','Chill Clip','Cold Steel','Slice','Tear')}
 
 # ABTY: same-family pairs + generator->payoff
 FAMILY = {
  'One-Two Punch':'melee','Trench Barrel':'melee','Pugilist':'melee','Melee Momentum':'melee','Offhand Strike':'melee',
  'Collective Pugilism':'melee','Close to Melee':'melee','Swashbuckler':'melee',
- 'Demolitionist':'grenade','Desperate Measures':'grenade','Collective Demolition':'grenade','Ambitious Assassin':'grenade',
- 'Strategist':'class','Golden Tricorn':'class','Wellspring':'gen','Permeability':'gen','Thresh':'super',
-}
-ABTY_PAIRS = {frozenset(['Strategist','Golden Tricorn']), frozenset(['Wellspring','Permeability']),
+ 'Demolitionist':'grenade','Desperate Measures':'grenade','Collective Demolition':'grenade',
+ 'Strategist':'class','Wellspring':'gen','Permeability':'gen','Thresh':'super',
+}  # Paul 2026-11-23: Ambitious Assassin (magazine overflow) and Golden Tricorn (grenade/melee kill payoff) removed; no family link per Compendium
+ABTY_PAIRS = {frozenset(['Wellspring','Permeability']),
               frozenset(['Trench Barrel','One-Two Punch']), frozenset(['Demolitionist','Desperate Measures'])}
+# Paul 2026-11-23, from Compendium perk text: generator -> payoff loops. Strategist + Golden Tricorn dropped (class energy doesn't feed it).
+ABTY_PAIRS |= {frozenset(p) for p in [
+ ('Demolitionist','Adrenaline Junkie'),('Blast Distributor','Adrenaline Junkie'),('Demolitionist','Osmosis'),('Demolitionist','Golden Tricorn'),
+ ('Pugilist','Grave Robber'),('Pugilist','Blunt Execution Rounds'),('Pugilist','Golden Tricorn'),('Proximity Power','One-Two Punch'),
+ ('Strategist','Slice'),('Attrition Orbs','Explosive Light')]}
 
 # Parts: stats that count as additive even when negative
 NEG_GOOD = {'Charge Time','Draw Time'}
