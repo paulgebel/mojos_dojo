@@ -1,5 +1,5 @@
 {
- "version": "v2.19",
+ "version": "v2.20",
  "priority": [
   "PVE",
   "PVP",
@@ -58296,6 +58296,7 @@
    "picks": {
     "PVE": [
      "Envious Arsenal + Voltshot",
+     "Outlaw + Frenzy",
      "Outlaw + Voltshot",
      "Triple Tap + Demolitionist"
     ],
@@ -58363,6 +58364,36 @@
        ],
        [
         2173046394
+       ]
+      ],
+      "parts": [
+       [
+        "Arrowhead Brake",
+        "Corkscrew Rifling",
+        "Fluted Barrel"
+       ],
+       [
+        "Flared Magwell",
+        "Ricochet Rounds",
+        "Tactical Mag"
+       ]
+      ]
+     },
+     "Outlaw + Frenzy": {
+      "traits": [
+       [
+        "Outlaw"
+       ],
+       [
+        "Frenzy"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        1168162263
+       ],
+       [
+        4104185692
        ]
       ],
       "parts": [

@@ -124,6 +124,7 @@ OVERRIDES = {
  'Eyes Unveiled': {'PVE': [("Fourth Time's the Charm",'Precision Instrument')]},  # Paul 2026-11-04: LFR boss-damage pair
  'Mercurial Overreach': {'PVP': [('No Distractions','Closing Time')]},  # Paul 2026-11-06, triage ruling
  'Spare Rations': {'PVP': [('Keep Away','Opening Shot')]},  # Paul 2026-11-06, triage ruling (lane HC)
+ 'Sole Survivor': {'PVE': [('Outlaw','Frenzy')]},  # Paul 2026-11-23, triage ruling: PvE stand-in after Firing Line left PVE (solo)
  'Veiled Threat': {'PVE': [('Strategist','Headstone'),('Threat Detector','Headstone')]},  # 2026-11-13: community consensus (Blueberries, Sportskeeda, Deltia); generator picked Strategist + Collective Action, no link
 }
 
