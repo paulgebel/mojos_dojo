@@ -137,3 +137,7 @@ TYPE_ANCHORS = {
 DROPS = {
  'Veiled Threat': {'PVE': [('Strategist','Collective Action')]},  # 2026-11-13: no link between class energy and elemental-pickup damage
 }
+
+# Traits that never define a PVE target: Paul plays solo (2026-11-22), so fireteam-gated perks rarely proc.
+# Applied before PVE selection; the weapon's next-best solo pair takes the slot.
+SOLO_EXCLUDE = {'Firing Line'}  # needs 2+ allies nearby

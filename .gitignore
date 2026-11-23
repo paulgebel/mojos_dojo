@@ -6,3 +6,4 @@ statdefs.json
 generator/pools.json
 generator/owned.txt
 __pycache__/
+manifest_version.txt

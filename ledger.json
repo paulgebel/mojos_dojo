@@ -1,5 +1,5 @@
 {
- "version": "v2.17",
+ "version": "v2.18",
  "priority": [
   "PVE",
   "PVP",
@@ -26495,7 +26495,7 @@
    "picks": {
     "PVE": [
      "Clown Cartridge + Demolitionist",
-     "Jolting Feedback + Firing Line"
+     "Jolting Feedback + Elemental Honing"
     ],
     "UTLY": [
      "Auto-Loading Holster + Demolitionist"
@@ -26536,13 +26536,13 @@
        ]
       ]
      },
-     "Jolting Feedback + Firing Line": {
+     "Jolting Feedback + Elemental Honing": {
       "traits": [
        [
         "Jolting Feedback"
        ],
        [
-        "Firing Line"
+        "Elemental Honing"
        ]
       ],
       "trait_hashes": [
@@ -26550,7 +26550,7 @@
         3966416502
        ],
        [
-        1771339417
+        1089671869
        ]
       ],
       "parts": [
@@ -26646,7 +26646,7 @@
    ],
    "picks": {
     "PVE": [
-     "Envious Assassin + Firing Line"
+     "Envious Assassin + Precision Instrument"
     ],
     "ELEM": [
      "Headstone + Chill Clip"
@@ -26657,13 +26657,13 @@
    },
    "targets": {
     "PVE": {
-     "Envious Assassin + Firing Line": {
+     "Envious Assassin + Precision Instrument": {
       "traits": [
        [
         "Envious Assassin"
        ],
        [
-        "Firing Line"
+        "Precision Instrument"
        ]
       ],
       "trait_hashes": [
@@ -26671,7 +26671,7 @@
         968510818
        ],
        [
-        1771339417
+        555281244
        ]
       ],
       "parts": [
@@ -29439,8 +29439,8 @@
    ],
    "picks": {
     "PVE": [
-     "Grave Robber + Firing Line",
-     "Reconstruction + Firing Line"
+     "Grave Robber + Vorpal Weapon",
+     "Reconstruction + Killing Tally"
     ],
     "PVP": [
      "Zen Moment + Opening Shot"
@@ -29454,13 +29454,13 @@
    },
    "targets": {
     "PVE": {
-     "Grave Robber + Firing Line": {
+     "Grave Robber + Vorpal Weapon": {
       "traits": [
        [
         "Grave Robber"
        ],
        [
-        "Firing Line"
+        "Vorpal Weapon"
        ]
       ],
       "trait_hashes": [
@@ -29468,7 +29468,7 @@
         1631667848
        ],
        [
-        1771339417
+        1546637391
        ]
       ],
       "parts": [
@@ -29484,13 +29484,13 @@
        ]
       ]
      },
-     "Reconstruction + Firing Line": {
+     "Reconstruction + Killing Tally": {
       "traits": [
        [
         "Reconstruction"
        ],
        [
-        "Firing Line"
+        "Killing Tally"
        ]
       ],
       "trait_hashes": [
@@ -29498,7 +29498,7 @@
         1523832109
        ],
        [
-        1771339417
+        557221067
        ]
       ],
       "parts": [
@@ -55869,7 +55869,7 @@
    ],
    "picks": {
     "PVE": [
-     "Clown Cartridge + Firing Line"
+     "Clown Cartridge + Outlaw"
     ],
     "PVP": [
      "Pulse Monitor + Opening Shot"
@@ -55877,13 +55877,13 @@
    },
    "targets": {
     "PVE": {
-     "Clown Cartridge + Firing Line": {
+     "Clown Cartridge + Outlaw": {
       "traits": [
        [
         "Clown Cartridge"
        ],
        [
-        "Firing Line"
+        "Outlaw"
        ]
       ],
       "trait_hashes": [
@@ -55891,7 +55891,7 @@
         2284787283
        ],
        [
-        1771339417
+        1168162263
        ]
       ],
       "parts": [
@@ -56887,7 +56887,7 @@
    ],
    "picks": {
     "PVE": [
-     "Wellspring + Firing Line"
+     "Wellspring + Headstone"
     ],
     "PVP": [
      "Keep Away + Opening Shot"
@@ -56895,13 +56895,13 @@
    },
    "targets": {
     "PVE": {
-     "Wellspring + Firing Line": {
+     "Wellspring + Headstone": {
       "traits": [
        [
         "Wellspring"
        ],
        [
-        "Firing Line"
+        "Headstone"
        ]
       ],
       "trait_hashes": [
@@ -56909,7 +56909,7 @@
         3592538738
        ],
        [
-        1771339417
+        124408337
        ]
       ],
       "parts": [
@@ -58089,7 +58089,7 @@
    ],
    "picks": {
     "PVE": [
-     "Outlaw + Firing Line"
+     "Outlaw + Frenzy"
     ],
     "PVP": [
      "Moving Target + Opening Shot"
@@ -58100,13 +58100,13 @@
    },
    "targets": {
     "PVE": {
-     "Outlaw + Firing Line": {
+     "Outlaw + Frenzy": {
       "traits": [
        [
         "Outlaw"
        ],
        [
-        "Firing Line"
+        "Frenzy"
        ]
       ],
       "trait_hashes": [
@@ -58114,7 +58114,7 @@
         1168162263
        ],
        [
-        1771339417
+        4104185692
        ]
       ],
       "parts": [
@@ -58297,7 +58297,7 @@
     "PVE": [
      "Envious Arsenal + Voltshot",
      "Outlaw + Voltshot",
-     "Triple Tap + Firing Line"
+     "Triple Tap + Demolitionist"
     ],
     "PVP": [
      "Snapshot Sights + Eye of the Storm",
@@ -58318,13 +58318,13 @@
    },
    "targets": {
     "PVE": {
-     "Triple Tap + Firing Line": {
+     "Triple Tap + Demolitionist": {
       "traits": [
        [
         "Triple Tap"
        ],
        [
-        "Firing Line"
+        "Demolitionist"
        ]
       ],
       "trait_hashes": [
@@ -58332,7 +58332,7 @@
         3400784728
        ],
        [
-        1771339417
+        3523296417
        ]
       ],
       "parts": [
@@ -58933,7 +58933,7 @@
    ],
    "picks": {
     "PVE": [
-     "Auto-Loading Holster + Firing Line",
+     "Auto-Loading Holster + Frenzy",
      "Rewind Rounds + Kinetic Tremors"
     ],
     "PVP": [
@@ -58949,13 +58949,13 @@
    },
    "targets": {
     "PVE": {
-     "Auto-Loading Holster + Firing Line": {
+     "Auto-Loading Holster + Frenzy": {
       "traits": [
        [
         "Auto-Loading Holster"
        ],
        [
-        "Firing Line"
+        "Frenzy"
        ]
       ],
       "trait_hashes": [
@@ -58963,7 +58963,7 @@
         3300816228
        ],
        [
-        1771339417
+        4104185692
        ]
       ],
       "parts": [
