@@ -1,5 +1,5 @@
 {
- "version": "v2.21",
+ "version": "v2.22",
  "priority": [
   "PVE",
   "PVP",
@@ -10048,6 +10048,57 @@
     }
    }
   },
+  "Iota Draconis": {
+   "type": "Fusion Rifle",
+   "frame": "High-Impact Frame",
+   "element": "solar",
+   "weak": [
+    "Reload Speed",
+    "Handling"
+   ],
+   "variants": [
+    3044460004
+   ],
+   "picks": {
+    "PVE": [
+     "Feeding Frenzy + Frenzy"
+    ]
+   },
+   "targets": {
+    "PVE": {
+     "Feeding Frenzy + Frenzy": {
+      "traits": [
+       [
+        "Feeding Frenzy"
+       ],
+       [
+        "Frenzy"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        2779035018
+       ],
+       [
+        4104185692
+       ]
+      ],
+      "parts": [
+       [
+        "Arrowhead Brake",
+        "Corkscrew Rifling",
+        "Fluted Barrel"
+       ],
+       [
+        "Enhanced Battery",
+        "Particle Repeater",
+        "Projection Fuse"
+       ]
+      ]
+     }
+    }
+   }
+  },
   "Lionfish-4fr": {
    "type": "Fusion Rifle",
    "frame": "Rapid-Fire Frame",
@@ -13383,6 +13434,127 @@
         "High-Velocity Rounds",
         "Spike Grenades",
         "Sticky Grenades"
+       ]
+      ]
+     }
+    }
+   }
+  },
+  "Berenger's Memory": {
+   "type": "Grenade Launcher",
+   "frame": "Rapid-Fire Frame",
+   "element": "void",
+   "weak": [
+    "Handling",
+    "Blast Radius"
+   ],
+   "variants": [
+    407621213
+   ],
+   "picks": {
+    "PVE": [
+     "Clown Cartridge + Demolitionist"
+    ],
+    "PVP": [
+     "Quickdraw + Elemental Capacitor"
+    ],
+    "UTLY": [
+     "Field Prep + Auto-Loading Holster"
+    ]
+   },
+   "targets": {
+    "PVE": {
+     "Clown Cartridge + Demolitionist": {
+      "traits": [
+       [
+        "Clown Cartridge"
+       ],
+       [
+        "Demolitionist"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        2284787283
+       ],
+       [
+        3523296417
+       ]
+      ],
+      "parts": [
+       [
+        "Countermass",
+        "Quick Launch",
+        "Smart Drift Control"
+       ],
+       [
+        "High-Velocity Rounds",
+        "Spike Grenades",
+        "Thermoplastic Grenades"
+       ]
+      ]
+     }
+    },
+    "PVP": {
+     "Quickdraw + Elemental Capacitor": {
+      "traits": [
+       [
+        "Quickdraw"
+       ],
+       [
+        "Elemental Capacitor"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        706527188
+       ],
+       [
+        3511092054
+       ]
+      ],
+      "parts": [
+       [
+        "Countermass",
+        "Quick Launch",
+        "Smart Drift Control"
+       ],
+       [
+        "High-Velocity Rounds",
+        "Spike Grenades",
+        "Thermoplastic Grenades"
+       ]
+      ]
+     }
+    },
+    "UTLY": {
+     "Field Prep + Auto-Loading Holster": {
+      "traits": [
+       [
+        "Field Prep"
+       ],
+       [
+        "Auto-Loading Holster"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        2869569095
+       ],
+       [
+        3300816228
+       ]
+      ],
+      "parts": [
+       [
+        "Countermass",
+        "Quick Launch",
+        "Smart Drift Control"
+       ],
+       [
+        "High-Velocity Rounds",
+        "Spike Grenades",
+        "Thermoplastic Grenades"
        ]
       ]
      }
@@ -54921,6 +55093,57 @@
     }
    }
   },
+  "Farewell": {
+   "type": "Sidearm",
+   "frame": "Lightweight Frame",
+   "element": "kinetic",
+   "weak": [
+    "Range",
+    "Stability"
+   ],
+   "variants": [
+    541188001
+   ],
+   "picks": {
+    "PVE": [
+     "Subsistence + Frenzy"
+    ]
+   },
+   "targets": {
+    "PVE": {
+     "Subsistence + Frenzy": {
+      "traits": [
+       [
+        "Subsistence"
+       ],
+       [
+        "Frenzy"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        1820235745
+       ],
+       [
+        4104185692
+       ]
+      ],
+      "parts": [
+       [
+        "Corkscrew Rifling",
+        "Hammer-Forged Rifling",
+        "Smallbore"
+       ],
+       [
+        "Accurized Rounds",
+        "Assault Mag",
+        "Ricochet Rounds"
+       ]
+      ]
+     }
+    }
+   }
+  },
   "Faustus Decline": {
    "type": "Sidearm",
    "frame": "Lightweight Frame",
@@ -57478,6 +57701,56 @@
     }
    }
   },
+  "The Vision": {
+   "type": "Sidearm",
+   "frame": "Adaptive Burst",
+   "element": "arc",
+   "weak": [
+    "Range",
+    "Reload Speed"
+   ],
+   "variants": [
+    2414141462
+   ],
+   "picks": {
+    "PVE": [
+     "Grave Robber + Kill Clip"
+    ]
+   },
+   "targets": {
+    "PVE": {
+     "Grave Robber + Kill Clip": {
+      "traits": [
+       [
+        "Grave Robber"
+       ],
+       [
+        "Kill Clip"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        1631667848
+       ],
+       [
+        1015611457
+       ]
+      ],
+      "parts": [
+       [
+        "QuickDot SAS",
+        "Shortspec SAS",
+        "Tactic SAS"
+       ],
+       [
+        "Drop Mag",
+        "Flared Magwell"
+       ]
+      ]
+     }
+    }
+   }
+  },
   "Tinasha's Mastery": {
    "type": "Sidearm",
    "frame": "Micro-Missile Frame",
@@ -58798,6 +59071,127 @@
         "Fluted Barrel",
         "Polygonal Rifling",
         "Smallbore"
+       ],
+       [
+        "Appended Mag",
+        "Flared Magwell",
+        "Tactical Mag"
+       ]
+      ]
+     }
+    }
+   }
+  },
+  "Far Future": {
+   "type": "Sniper Rifle",
+   "frame": "Adaptive Frame",
+   "element": "solar",
+   "weak": [
+    "Handling",
+    "Reload Speed"
+   ],
+   "variants": [
+    893527433
+   ],
+   "picks": {
+    "PVE": [
+     "Auto-Loading Holster + Demolitionist"
+    ],
+    "PVP": [
+     "Quickdraw + Opening Shot"
+    ],
+    "UTLY": [
+     "Lead from Gold + Wellspring"
+    ]
+   },
+   "targets": {
+    "PVE": {
+     "Auto-Loading Holster + Demolitionist": {
+      "traits": [
+       [
+        "Auto-Loading Holster"
+       ],
+       [
+        "Demolitionist"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        3300816228
+       ],
+       [
+        3523296417
+       ]
+      ],
+      "parts": [
+       [
+        "Arrowhead Brake",
+        "Corkscrew Rifling",
+        "Fluted Barrel"
+       ],
+       [
+        "Appended Mag",
+        "Flared Magwell",
+        "Tactical Mag"
+       ]
+      ]
+     }
+    },
+    "PVP": {
+     "Quickdraw + Opening Shot": {
+      "traits": [
+       [
+        "Quickdraw"
+       ],
+       [
+        "Opening Shot"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        706527188
+       ],
+       [
+        47981717
+       ]
+      ],
+      "parts": [
+       [
+        "Arrowhead Brake",
+        "Corkscrew Rifling",
+        "Fluted Barrel"
+       ],
+       [
+        "Appended Mag",
+        "Flared Magwell",
+        "Tactical Mag"
+       ]
+      ]
+     }
+    },
+    "UTLY": {
+     "Lead from Gold + Wellspring": {
+      "traits": [
+       [
+        "Lead from Gold"
+       ],
+       [
+        "Wellspring"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        1556840489
+       ],
+       [
+        3592538738
+       ]
+      ],
+      "parts": [
+       [
+        "Arrowhead Brake",
+        "Corkscrew Rifling",
+        "Fluted Barrel"
        ],
        [
         "Appended Mag",
