@@ -188,7 +188,7 @@ for h, perks, note in final:
 dupes = len(text) - len(set(text))
 hdr = [f"title:Mojo's Dojo {VERSION}",
        "description:Paul's 5/5 godroll compendium. Tags in priority order: [PVE] [PVP] [ELEM] [ABTY] [UTLY] [JKPT]. Base hashes only.",
-       f"// {VERSION}: {len(ledger)} owned random-roll legendaries, every Adept/reissue variant. Live: raw.githubusercontent.com/mojotikian/mojos_dojo/main/mojos_dojo.txt"]
+       f"// {VERSION}: {len(ledger)} owned random-roll legendaries, every Adept/reissue variant. Live: raw.githubusercontent.com/paulgebel/mojos_dojo/main/mojos_dojo.txt"]
 jk_n = len(text)
 out = hdr + ['// One line per roll; the note lists every category it satisfies, in priority order. [JKPT] = any additive parts.', ''] + blocks
 open('mojos_dojo.txt','w').write('\n'.join(out) + '\n')
