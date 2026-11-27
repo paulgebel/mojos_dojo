@@ -1,5 +1,5 @@
 {
- "version": "v2.24",
+ "version": "v2.25",
  "priority": [
   "PVE",
   "PVP",
@@ -18269,6 +18269,8 @@
      "Lone Wolf + Closing Time"
     ],
     "ABTY": [
+     "Grave Robber + One-Two Punch",
+     "Grave Robber + Trench Barrel",
      "Proximity Power + One-Two Punch"
     ]
    },
@@ -18336,6 +18338,64 @@
      }
     },
     "ABTY": {
+     "Grave Robber + One-Two Punch": {
+      "traits": [
+       [
+        "Grave Robber"
+       ],
+       [
+        "One-Two Punch"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        1631667848
+       ],
+       [
+        2679249093
+       ]
+      ],
+      "parts": [
+       [
+        "Barrel Shroud",
+        "Corkscrew Rifling",
+        "Smoothbore"
+       ],
+       [
+        "Drop Mag",
+        "Flared Magwell"
+       ]
+      ]
+     },
+     "Grave Robber + Trench Barrel": {
+      "traits": [
+       [
+        "Grave Robber"
+       ],
+       [
+        "Trench Barrel"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        1631667848
+       ],
+       [
+        2360754333
+       ]
+      ],
+      "parts": [
+       [
+        "Barrel Shroud",
+        "Corkscrew Rifling",
+        "Smoothbore"
+       ],
+       [
+        "Drop Mag",
+        "Flared Magwell"
+       ]
+      ]
+     },
      "Proximity Power + One-Two Punch": {
       "traits": [
        [
@@ -46480,6 +46540,11 @@
      "Slideshot + Opening Shot",
      "Slideshot + Snapshot Sights"
     ],
+    "ABTY": [
+     "Grave Robber + One-Two Punch",
+     "Grave Robber + Trench Barrel",
+     "One-Two Punch + Trench Barrel"
+    ],
     "UTLY": [
      "Field Prep + Wellspring"
     ],
@@ -46487,9 +46552,6 @@
      "Elemental Capacitor + Destabilizing Rounds",
      "Repulsor Brace + Destabilizing Rounds",
      "Repulsor Brace + Elemental Honing"
-    ],
-    "ABTY": [
-     "One-Two Punch + Trench Barrel"
     ]
    },
    "targets": {
@@ -46677,6 +46739,98 @@
       ]
      }
     },
+    "ABTY": {
+     "Grave Robber + One-Two Punch": {
+      "traits": [
+       [
+        "Grave Robber"
+       ],
+       [
+        "One-Two Punch"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        1631667848
+       ],
+       [
+        2679249093
+       ]
+      ],
+      "parts": [
+       [
+        "Barrel Shroud",
+        "Corkscrew Rifling",
+        "Smoothbore"
+       ],
+       [
+        "Accurized Rounds",
+        "Assault Mag",
+        "Light Mag"
+       ]
+      ]
+     },
+     "Grave Robber + Trench Barrel": {
+      "traits": [
+       [
+        "Grave Robber"
+       ],
+       [
+        "Trench Barrel"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        1631667848
+       ],
+       [
+        2360754333
+       ]
+      ],
+      "parts": [
+       [
+        "Barrel Shroud",
+        "Corkscrew Rifling",
+        "Smoothbore"
+       ],
+       [
+        "Accurized Rounds",
+        "Assault Mag",
+        "Light Mag"
+       ]
+      ]
+     },
+     "One-Two Punch + Trench Barrel": {
+      "traits": [
+       [
+        "One-Two Punch"
+       ],
+       [
+        "Trench Barrel"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        2679249093
+       ],
+       [
+        2360754333
+       ]
+      ],
+      "parts": [
+       [
+        "Barrel Shroud",
+        "Corkscrew Rifling",
+        "Smoothbore"
+       ],
+       [
+        "Accurized Rounds",
+        "Assault Mag",
+        "Light Mag"
+       ]
+      ]
+     }
+    },
     "UTLY": {
      "Field Prep + Wellspring": {
       "traits": [
@@ -46785,38 +46939,6 @@
        ],
        [
         1089671869
-       ]
-      ],
-      "parts": [
-       [
-        "Barrel Shroud",
-        "Corkscrew Rifling",
-        "Smoothbore"
-       ],
-       [
-        "Accurized Rounds",
-        "Assault Mag",
-        "Light Mag"
-       ]
-      ]
-     }
-    },
-    "ABTY": {
-     "One-Two Punch + Trench Barrel": {
-      "traits": [
-       [
-        "One-Two Punch"
-       ],
-       [
-        "Trench Barrel"
-       ]
-      ],
-      "trait_hashes": [
-       [
-        2679249093
-       ],
-       [
-        2360754333
        ]
       ],
       "parts": [
@@ -47072,7 +47194,9 @@
      "Perpetual Motion + Opening Shot"
     ],
     "ABTY": [
+     "Grave Robber + One-Two Punch",
      "Grave Robber + Pugilist",
+     "Grave Robber + Trench Barrel",
      "Proximity Power + One-Two Punch"
     ]
    },
@@ -47172,6 +47296,66 @@
      }
     },
     "ABTY": {
+     "Grave Robber + Trench Barrel": {
+      "traits": [
+       [
+        "Grave Robber"
+       ],
+       [
+        "Trench Barrel"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        1631667848
+       ],
+       [
+        2360754333
+       ]
+      ],
+      "parts": [
+       [
+        "Barrel Shroud",
+        "Smallbore",
+        "Smoothbore"
+       ],
+       [
+        "Accurized Rounds",
+        "Flared Magwell",
+        "Tactical Mag"
+       ]
+      ]
+     },
+     "Grave Robber + One-Two Punch": {
+      "traits": [
+       [
+        "Grave Robber"
+       ],
+       [
+        "One-Two Punch"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        1631667848
+       ],
+       [
+        2679249093
+       ]
+      ],
+      "parts": [
+       [
+        "Barrel Shroud",
+        "Smallbore",
+        "Smoothbore"
+       ],
+       [
+        "Accurized Rounds",
+        "Flared Magwell",
+        "Tactical Mag"
+       ]
+      ]
+     },
      "Grave Robber + Pugilist": {
       "traits": [
        [
@@ -47691,6 +47875,8 @@
      "Slideshot + Closing Time"
     ],
     "ABTY": [
+     "Grave Robber + One-Two Punch",
+     "Grave Robber + Trench Barrel",
      "Offhand Strike + One-Two Punch"
     ]
    },
@@ -47840,6 +48026,76 @@
      }
     },
     "ABTY": {
+     "Grave Robber + One-Two Punch": {
+      "traits": [
+       [
+        "Grave Robber"
+       ],
+       [
+        "One-Two Punch"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        1631667848
+       ],
+       [
+        2679249093
+       ]
+      ],
+      "parts": [
+       [
+        "Barrel Shroud",
+        "Corkscrew Rifling",
+        "Smallbore"
+       ],
+       [
+        "Assault Mag",
+        "Flared Magwell",
+        "Tactical Mag"
+       ],
+       [
+        "Composite Stock",
+        "Hand-Laid Stock",
+        "Short-Action Stock"
+       ]
+      ]
+     },
+     "Grave Robber + Trench Barrel": {
+      "traits": [
+       [
+        "Grave Robber"
+       ],
+       [
+        "Trench Barrel"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        1631667848
+       ],
+       [
+        2360754333
+       ]
+      ],
+      "parts": [
+       [
+        "Barrel Shroud",
+        "Corkscrew Rifling",
+        "Smallbore"
+       ],
+       [
+        "Assault Mag",
+        "Flared Magwell",
+        "Tactical Mag"
+       ],
+       [
+        "Composite Stock",
+        "Hand-Laid Stock",
+        "Short-Action Stock"
+       ]
+      ]
+     },
      "Offhand Strike + One-Two Punch": {
       "traits": [
        [
@@ -48543,6 +48799,9 @@
      "Firmly Planted + Opening Shot",
      "Slideshot + Closing Time"
     ],
+    "ABTY": [
+     "Grave Robber + One-Two Punch"
+    ],
     "UTLY": [
      "Field Prep + Demolitionist"
     ]
@@ -48672,6 +48931,38 @@
       ]
      }
     },
+    "ABTY": {
+     "Grave Robber + One-Two Punch": {
+      "traits": [
+       [
+        "Grave Robber"
+       ],
+       [
+        "One-Two Punch"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        1631667848
+       ],
+       [
+        2679249093
+       ]
+      ],
+      "parts": [
+       [
+        "Barrel Shroud",
+        "Smallbore",
+        "Smoothbore"
+       ],
+       [
+        "Accurized Rounds",
+        "Assault Mag",
+        "Tactical Mag"
+       ]
+      ]
+     }
+    },
     "UTLY": {
      "Field Prep + Demolitionist": {
       "traits": [
@@ -48729,12 +49020,14 @@
      "Opening Shot + Closing Time",
      "Opening Shot + Hip-Fire Grip"
     ],
-    "UTLY": [
-     "Field Prep + Demolitionist"
-    ],
     "ABTY": [
+     "Grave Robber + One-Two Punch",
+     "Grave Robber + Trench Barrel",
      "Pugilist + One-Two Punch",
      "Pugilist + Swashbuckler"
+    ],
+    "UTLY": [
+     "Field Prep + Demolitionist"
     ],
     "ELEM": [
      "Heal Clip + Incandescent"
@@ -48895,22 +49188,22 @@
       ]
      }
     },
-    "UTLY": {
-     "Field Prep + Demolitionist": {
+    "ABTY": {
+     "Grave Robber + One-Two Punch": {
       "traits": [
        [
-        "Field Prep"
+        "Grave Robber"
        ],
        [
-        "Demolitionist"
+        "One-Two Punch"
        ]
       ],
       "trait_hashes": [
        [
-        2869569095
+        1631667848
        ],
        [
-        3523296417
+        2679249093
        ]
       ],
       "parts": [
@@ -48925,9 +49218,7 @@
         "Tactical Mag"
        ]
       ]
-     }
-    },
-    "ABTY": {
+     },
      "Pugilist + One-Two Punch": {
       "traits": [
        [
@@ -48973,6 +49264,68 @@
        ],
        [
         4082225868
+       ]
+      ],
+      "parts": [
+       [
+        "Barrel Shroud",
+        "Corkscrew Rifling",
+        "Smallbore"
+       ],
+       [
+        "Assault Mag",
+        "Flared Magwell",
+        "Tactical Mag"
+       ]
+      ]
+     },
+     "Grave Robber + Trench Barrel": {
+      "traits": [
+       [
+        "Grave Robber"
+       ],
+       [
+        "Trench Barrel"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        1631667848
+       ],
+       [
+        2360754333
+       ]
+      ],
+      "parts": [
+       [
+        "Barrel Shroud",
+        "Corkscrew Rifling",
+        "Smallbore"
+       ],
+       [
+        "Assault Mag",
+        "Flared Magwell",
+        "Tactical Mag"
+       ]
+      ]
+     }
+    },
+    "UTLY": {
+     "Field Prep + Demolitionist": {
+      "traits": [
+       [
+        "Field Prep"
+       ],
+       [
+        "Demolitionist"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        2869569095
+       ],
+       [
+        3523296417
        ]
       ],
       "parts": [
@@ -49161,6 +49514,10 @@
     ],
     "PVP": [
      "Slideshot + Opening Shot"
+    ],
+    "ABTY": [
+     "Grave Robber + One-Two Punch",
+     "Grave Robber + Trench Barrel"
     ]
    },
    "targets": {
@@ -49212,6 +49569,68 @@
        ],
        [
         47981717
+       ]
+      ],
+      "parts": [
+       [
+        "Barrel Shroud",
+        "Corkscrew Rifling",
+        "Smallbore"
+       ],
+       [
+        "Assault Mag",
+        "Flared Magwell",
+        "Tactical Mag"
+       ]
+      ]
+     }
+    },
+    "ABTY": {
+     "Grave Robber + One-Two Punch": {
+      "traits": [
+       [
+        "Grave Robber"
+       ],
+       [
+        "One-Two Punch"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        1631667848
+       ],
+       [
+        2679249093
+       ]
+      ],
+      "parts": [
+       [
+        "Barrel Shroud",
+        "Corkscrew Rifling",
+        "Smallbore"
+       ],
+       [
+        "Assault Mag",
+        "Flared Magwell",
+        "Tactical Mag"
+       ]
+      ]
+     },
+     "Grave Robber + Trench Barrel": {
+      "traits": [
+       [
+        "Grave Robber"
+       ],
+       [
+        "Trench Barrel"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        1631667848
+       ],
+       [
+        2360754333
        ]
       ],
       "parts": [
@@ -49405,16 +49824,16 @@
     "PVP": [
      "Quickdraw + Opening Shot"
     ],
+    "ABTY": [
+     "Grave Robber + One-Two Punch",
+     "Grave Robber + Trench Barrel",
+     "Pugilist + One-Two Punch"
+    ],
     "UTLY": [
      "Lead from Gold + Thresh"
     ],
     "ELEM": [
      "Rimestealer + Crystalline Corpsebloom"
-    ],
-    "ABTY": [
-     "Proximity Power + One-Two Punch",
-     "Pugilist + One-Two Punch",
-     "Pugilist + Trench Barrel"
     ]
    },
    "targets": {
@@ -49482,6 +49901,98 @@
       ]
      }
     },
+    "ABTY": {
+     "Grave Robber + One-Two Punch": {
+      "traits": [
+       [
+        "Grave Robber"
+       ],
+       [
+        "One-Two Punch"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        1631667848
+       ],
+       [
+        2679249093
+       ]
+      ],
+      "parts": [
+       [
+        "Barrel Shroud",
+        "Smallbore",
+        "Smoothbore"
+       ],
+       [
+        "Accurized Rounds",
+        "Flared Magwell",
+        "Tactical Mag"
+       ]
+      ]
+     },
+     "Grave Robber + Trench Barrel": {
+      "traits": [
+       [
+        "Grave Robber"
+       ],
+       [
+        "Trench Barrel"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        1631667848
+       ],
+       [
+        2360754333
+       ]
+      ],
+      "parts": [
+       [
+        "Barrel Shroud",
+        "Smallbore",
+        "Smoothbore"
+       ],
+       [
+        "Accurized Rounds",
+        "Flared Magwell",
+        "Tactical Mag"
+       ]
+      ]
+     },
+     "Pugilist + One-Two Punch": {
+      "traits": [
+       [
+        "Pugilist"
+       ],
+       [
+        "One-Two Punch"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        691659142
+       ],
+       [
+        2679249093
+       ]
+      ],
+      "parts": [
+       [
+        "Barrel Shroud",
+        "Smallbore",
+        "Smoothbore"
+       ],
+       [
+        "Accurized Rounds",
+        "Flared Magwell",
+        "Tactical Mag"
+       ]
+      ]
+     }
+    },
     "UTLY": {
      "Lead from Gold + Thresh": {
       "traits": [
@@ -49530,98 +50041,6 @@
        ],
        [
         2922950962
-       ]
-      ],
-      "parts": [
-       [
-        "Barrel Shroud",
-        "Smallbore",
-        "Smoothbore"
-       ],
-       [
-        "Accurized Rounds",
-        "Flared Magwell",
-        "Tactical Mag"
-       ]
-      ]
-     }
-    },
-    "ABTY": {
-     "Pugilist + One-Two Punch": {
-      "traits": [
-       [
-        "Pugilist"
-       ],
-       [
-        "One-Two Punch"
-       ]
-      ],
-      "trait_hashes": [
-       [
-        691659142
-       ],
-       [
-        2679249093
-       ]
-      ],
-      "parts": [
-       [
-        "Barrel Shroud",
-        "Smallbore",
-        "Smoothbore"
-       ],
-       [
-        "Accurized Rounds",
-        "Flared Magwell",
-        "Tactical Mag"
-       ]
-      ]
-     },
-     "Pugilist + Trench Barrel": {
-      "traits": [
-       [
-        "Pugilist"
-       ],
-       [
-        "Trench Barrel"
-       ]
-      ],
-      "trait_hashes": [
-       [
-        691659142
-       ],
-       [
-        2360754333
-       ]
-      ],
-      "parts": [
-       [
-        "Barrel Shroud",
-        "Smallbore",
-        "Smoothbore"
-       ],
-       [
-        "Accurized Rounds",
-        "Flared Magwell",
-        "Tactical Mag"
-       ]
-      ]
-     },
-     "Proximity Power + One-Two Punch": {
-      "traits": [
-       [
-        "Proximity Power"
-       ],
-       [
-        "One-Two Punch"
-       ]
-      ],
-      "trait_hashes": [
-       [
-        4190679284
-       ],
-       [
-        2679249093
        ]
       ],
       "parts": [
@@ -51901,6 +52320,9 @@
      "Slideshot + Elemental Capacitor",
      "Slideshot + Trench Barrel"
     ],
+    "ABTY": [
+     "Grave Robber + One-Two Punch"
+    ],
     "UTLY": [
      "Lead from Gold + Wellspring"
     ],
@@ -52017,6 +52439,38 @@
        ],
        [
         2360754333
+       ]
+      ],
+      "parts": [
+       [
+        "Barrel Shroud",
+        "Smallbore",
+        "Smoothbore"
+       ],
+       [
+        "Accurized Rounds",
+        "Flared Magwell",
+        "Tactical Mag"
+       ]
+      ]
+     }
+    },
+    "ABTY": {
+     "Grave Robber + One-Two Punch": {
+      "traits": [
+       [
+        "Grave Robber"
+       ],
+       [
+        "One-Two Punch"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        1631667848
+       ],
+       [
+        2679249093
        ]
       ],
       "parts": [

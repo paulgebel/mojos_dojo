@@ -305,6 +305,9 @@ ABTY_PAIRS |= {frozenset(p) for p in [
  ('Demolitionist','Adrenaline Junkie'),('Blast Distributor','Adrenaline Junkie'),('Demolitionist','Osmosis'),('Demolitionist','Golden Tricorn'),
  ('Pugilist','Grave Robber'),('Pugilist','Blunt Execution Rounds'),('Pugilist','Golden Tricorn'),('Proximity Power','One-Two Punch'),
  ('Strategist','Slice'),('Attrition Orbs','Explosive Light')]}
+# Paul 2026-11-27, triage ruling (Last Man Standing): Grave Robber refills on a powered melee; One-Two Punch buffs that melee
+# and Trench Barrel buffs the next 3 shots from it (Compendium).
+ABTY_PAIRS |= {frozenset(p) for p in [('One-Two Punch','Grave Robber'),('Trench Barrel','Grave Robber')]}
 
 # Parts: stats that count as additive even when negative
 NEG_GOOD = {'Charge Time','Draw Time'}
