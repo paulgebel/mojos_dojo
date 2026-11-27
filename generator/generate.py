@@ -4,8 +4,13 @@ from rules import *
 
 I = json.load(open('../items.json'))
 D = json.load(open('pools.json'))
-VERSION = 'v2.23'
+VERSION = 'v2.24'
 PRIORITY = ['PVE','PVP','ELEM','ABTY','UTLY','JKPT']  # Paul's tie order (2026-10-25); also note tag order
+# v2.24: a v2.23 PVE/PVP target moves only when the new best pair beats it by a full point (half-point
+# score gaps and ties are noise, and every move re-opens keepers). prior_targets.json is that frozen
+# anchor; rebuild it only as part of a deliberate rescore. 0 = pure numbers.
+PRIOR = json.load(open('prior_targets.json'))
+STICKY = float(__import__('os').environ.get('MOJO_STICKY', '1'))
 DMG = {1:'kinetic',2:'arc',3:'solar',4:'void',6:'stasis',7:'strand'}
 PARTCATS = {'barrels','magazines','tubes','magazines_gl','batteries','blades','guards','bowstrings','arrows',
             'hafts','scopes','stocks','grips','rails','bolts','v950.new.sword0.blades','v950.new.sword0.guards'}
@@ -60,6 +65,15 @@ def elem_ok(t, wel):
     e = ELEM.get(t)
     return e is not None and (e == 'any' or e == wel or wel == 'kinetic')
 
+def pick(cands, score, w, cat):
+    best = max(cands, key=score)
+    prior = {frozenset(k.split(' + ')) for k in PRIOR.get(w['name'], {}).get(cat, [])}
+    held = [p for p in cands if frozenset([p[-2]['n'], p[-1]['n']]) in prior]
+    if held:
+        h = max(held, key=score)
+        if score(best) - score(h) < STICKY: return h
+    return best
+
 def choose(w):
     fc = [c for c in w['cols'] if c[0]['c'] == 'frames']
     if len(fc) < 2: return {}
@@ -71,15 +85,16 @@ def choose(w):
     res = {}
     # PVE
     Psolo = [p for p in P if p[0]['n'] not in SOLO_EXCLUDE and p[1]['n'] not in SOLO_EXCLUDE] or P
-    best = max(Psolo, key=lambda p: g(p[0]['n'],1)+g(p[1]['n'],1)+PVE_PAIRS.get(frozenset([p[0]['n'],p[1]['n']]),0))
+    best = pick(Psolo, lambda p: g(p[0]['n'],1)+g(p[1]['n'],1)+PVE_PAIRS.get(frozenset([p[0]['n'],p[1]['n']]),0), w, 'PVE')
     res['PVE'] = [best]
     # PVP: both perks must work before the kill. Dropped pairs leave the pool first, so the next-best pair is picked.
     vdrop = [frozenset(p) for p in DROPS.get(w['name'], {}).get('PVP', [])]
     pv = [(pvp_val(a['n'],wt)+pvp_val(b['n'],wt),a,b) for a,b in P if min(pvp_val(a['n'],wt),pvp_val(b['n'],wt)) >= 3
           and frozenset([a['n'],b['n']]) not in vdrop]
+    pv = [x for x in pv if x[0] >= 9]
     if pv:
-        s,a,b = max(pv, key=lambda x:x[0])
-        if s >= 9: res['PVP'] = [(a,b)]
+        s,a,b = pick(pv, lambda x:x[0], w, 'PVP')
+        res['PVP'] = [(a,b)]
     # UTLY
     ut = [(g(a['n'],2)+g(b['n'],2),a,b) for a,b in P if min(g(a['n'],2),g(b['n'],2)) >= 4]
     if ut:
