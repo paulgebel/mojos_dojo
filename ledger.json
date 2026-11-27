@@ -1,5 +1,5 @@
 {
- "version": "v2.22",
+ "version": "v2.23",
  "priority": [
   "PVE",
   "PVP",
@@ -13456,7 +13456,7 @@
      "Clown Cartridge + Demolitionist"
     ],
     "PVP": [
-     "Quickdraw + Elemental Capacitor"
+     "Quickdraw + Disruption Break"
     ],
     "UTLY": [
      "Field Prep + Auto-Loading Holster"
@@ -13496,13 +13496,13 @@
      }
     },
     "PVP": {
-     "Quickdraw + Elemental Capacitor": {
+     "Quickdraw + Disruption Break": {
       "traits": [
        [
         "Quickdraw"
        ],
        [
-        "Elemental Capacitor"
+        "Disruption Break"
        ]
       ],
       "trait_hashes": [
@@ -13510,7 +13510,7 @@
         706527188
        ],
        [
-        3511092054
+        1683379515
        ]
       ],
       "parts": [
@@ -37502,9 +37502,6 @@
     "PVE": [
      "Stats for All + One for All"
     ],
-    "PVP": [
-     "Perpetual Motion + Turnabout"
-    ],
     "ABTY": [
      "Demolitionist + Adrenaline Junkie"
     ],
@@ -37529,38 +37526,6 @@
        ],
        [
         4049631843
-       ]
-      ],
-      "parts": [
-       [
-        "Corkscrew Rifling",
-        "Hammer-Forged Rifling",
-        "Smallbore"
-       ],
-       [
-        "Accurized Rounds",
-        "Assault Mag",
-        "Ricochet Rounds"
-       ]
-      ]
-     }
-    },
-    "PVP": {
-     "Perpetual Motion + Turnabout": {
-      "traits": [
-       [
-        "Perpetual Motion"
-       ],
-       [
-        "Turnabout"
-       ]
-      ],
-      "trait_hashes": [
-       [
-        1428297954
-       ],
-       [
-        2209918983
        ]
       ],
       "parts": [

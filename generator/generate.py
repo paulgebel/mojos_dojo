@@ -4,7 +4,7 @@ from rules import *
 
 I = json.load(open('../items.json'))
 D = json.load(open('pools.json'))
-VERSION = 'v2.22'
+VERSION = 'v2.23'
 PRIORITY = ['PVE','PVP','ELEM','ABTY','UTLY','JKPT']  # Paul's tie order (2026-10-25); also note tag order
 DMG = {1:'kinetic',2:'arc',3:'solar',4:'void',6:'stasis',7:'strand'}
 PARTCATS = {'barrels','magazines','tubes','magazines_gl','batteries','blades','guards','bowstrings','arrows',
@@ -73,8 +73,10 @@ def choose(w):
     Psolo = [p for p in P if p[0]['n'] not in SOLO_EXCLUDE and p[1]['n'] not in SOLO_EXCLUDE] or P
     best = max(Psolo, key=lambda p: g(p[0]['n'],1)+g(p[1]['n'],1)+PVE_PAIRS.get(frozenset([p[0]['n'],p[1]['n']]),0))
     res['PVE'] = [best]
-    # PVP: both perks must work before the kill
-    pv = [(pvp_val(a['n'],wt)+pvp_val(b['n'],wt),a,b) for a,b in P if min(pvp_val(a['n'],wt),pvp_val(b['n'],wt)) >= 3]
+    # PVP: both perks must work before the kill. Dropped pairs leave the pool first, so the next-best pair is picked.
+    vdrop = [frozenset(p) for p in DROPS.get(w['name'], {}).get('PVP', [])]
+    pv = [(pvp_val(a['n'],wt)+pvp_val(b['n'],wt),a,b) for a,b in P if min(pvp_val(a['n'],wt),pvp_val(b['n'],wt)) >= 3
+          and frozenset([a['n'],b['n']]) not in vdrop]
     if pv:
         s,a,b = max(pv, key=lambda x:x[0])
         if s >= 9: res['PVP'] = [(a,b)]

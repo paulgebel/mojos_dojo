@@ -148,6 +148,8 @@ TYPE_ANCHORS = {
 
 # Pairs a ruling removes from one weapon's targets (OVERRIDES only add). Applied after OVERRIDES.
 DROPS = {
+ 'Ogma PR6': {'PVP': [('Perpetual Motion','Turnabout')]},  # Paul 2026-11-27: Turnabout works only in Super (Compendium)
+ "Berenger's Memory": {'PVP': [('Quickdraw','Elemental Capacitor')]},  # Paul 2026-11-27: Elemental Capacitor is passive stats only (Compendium)
  'Veiled Threat': {'PVE': [('Strategist','Collective Action')]},  # 2026-11-13: no link between class energy and elemental-pickup damage
 }
 
