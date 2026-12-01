@@ -4,12 +4,14 @@ from rules import *
 
 I = json.load(open('../items.json'))
 D = json.load(open('pools.json'))
-VERSION = 'v2.25'
-PRIORITY = ['PVE','PVP','ELEM','ABTY','UTLY','JKPT']  # Paul's tie order (2026-10-25); also note tag order
+VERSION = 'v2.26'
+PRIORITY = ['DEEP','PVE','PVP','ELEM','ABTY','UTLY','JKPT']  # Paul's tie order (2026-10-25; DEEP first 2026-12-01); also note tag order
 # v2.24: a v2.23 PVE/PVP target moves only when the new best pair beats it by a full point (half-point
 # score gaps and ties are noise, and every move re-opens keepers). prior_targets.json is that frozen
 # anchor; rebuild it only as part of a deliberate rescore. 0 = pure numbers.
 PRIOR = json.load(open('prior_targets.json'))
+# v2.26: DEEP is the 7th category: the boss damage-phase pick (dps.py) for special and heavy weapons.
+import dps
 STICKY = float(__import__('os').environ.get('MOJO_STICKY', '1'))
 DMG = {1:'kinetic',2:'arc',3:'solar',4:'void',6:'stasis',7:'strand'}
 PARTCATS = {'barrels','magazines','tubes','magazines_gl','batteries','blades','guards','bowstrings','arrows',
@@ -87,6 +89,11 @@ def choose(w):
     Psolo = [p for p in P if p[0]['n'] not in SOLO_EXCLUDE and p[1]['n'] not in SOLO_EXCLUDE] or P
     best = pick(Psolo, lambda p: g(p[0]['n'],1)+g(p[1]['n'],1)+PVE_PAIRS.get(frozenset([p[0]['n'],p[1]['n']]),0), w, 'PVE')
     res['PVE'] = [best]
+    # DEEP: special and heavy only; a pair needs a real modelled gain; equal scores go to the better PVE pair
+    if w.get('ammo') in (2, 3):
+        key = lambda p: (round(dps.score(p[0]['n'], p[1]['n'], wt), 4), g(p[0]['n'],1)+g(p[1]['n'],1))
+        top = max(Psolo, key=key)
+        if key(top)[0] > 1.0: res['DEEP'] = [top]
     # PVP: both perks must work before the kill. Dropped pairs leave the pool first, so the next-best pair is picked.
     vdrop = [frozenset(p) for p in DROPS.get(w['name'], {}).get('PVP', [])]
     pv = [(pvp_val(a['n'],wt)+pvp_val(b['n'],wt),a,b) for a,b in P if min(pvp_val(a['n'],wt),pvp_val(b['n'],wt)) >= 3
@@ -151,6 +158,7 @@ ledger = collections.OrderedDict()
 skipped = collections.Counter()
 for h, w in sorted(D.items(), key=lambda x: (x[1]['type'], x[1]['name'])):
     if w['tier'] != 'Legendary': skipped['exotic/other'] += 1; continue
+    w['ammo'] = I.get(h, {}).get('equippingBlock', {}).get('ammoType', 0)
     res = choose(w)
     if not res: skipped['no trait pairs'] += 1; continue
     led = ledger.setdefault(w['name'], {'type': w['type'], 'frame': w['frame'], 'element': DMG.get(w['dmg'], 'kinetic'),
@@ -204,7 +212,7 @@ for h, perks, note in final:
     text.append(line)
 dupes = len(text) - len(set(text))
 hdr = [f"title:Mojo's Dojo {VERSION}",
-       "description:Paul's 5/5 godroll compendium. Tags in priority order: [PVE] [PVP] [ELEM] [ABTY] [UTLY] [JKPT]. Base hashes only.",
+       "description:Paul's 5/5 godroll compendium. Tags in priority order: [DEEP] [PVE] [PVP] [ELEM] [ABTY] [UTLY] [JKPT]. Base hashes only.",
        f"// {VERSION}: {len(ledger)} owned random-roll legendaries, every Adept/reissue variant. Live: raw.githubusercontent.com/paulgebel/mojos_dojo/main/mojos_dojo.txt"]
 jk_n = len(text)
 out = hdr + ['// One line per roll; the note lists every category it satisfies, in priority order. [JKPT] = any additive parts.', ''] + blocks
