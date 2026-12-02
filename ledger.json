@@ -1,5 +1,5 @@
 {
- "version": "v2.26",
+ "version": "v2.27",
  "priority": [
   "DEEP",
   "PVE",
@@ -80370,6 +80370,142 @@
        ],
        [
         1089671869
+       ]
+      ],
+      "parts": [
+       [
+        "Tempered Edge"
+       ],
+       [
+        "Enduring Guard"
+       ]
+      ]
+     }
+    }
+   }
+  },
+  "Sullen Claw": {
+   "type": "Sword",
+   "frame": "Lightweight Frame",
+   "element": "void",
+   "weak": [
+    "Charge Rate",
+    "Swing Speed"
+   ],
+   "variants": [
+    1085743380
+   ],
+   "picks": {
+    "DEEP": [
+     "Relentless Strikes + Whirlwind Blade"
+    ],
+    "PVE": [
+     "Flash Counter + Bait and Switch",
+     "Repulsor Brace + Bait and Switch"
+    ],
+    "ELEM": [
+     "Repulsor Brace + Destabilizing Rounds"
+    ]
+   },
+   "targets": {
+    "DEEP": {
+     "Relentless Strikes + Whirlwind Blade": {
+      "traits": [
+       [
+        "Relentless Strikes"
+       ],
+       [
+        "Whirlwind Blade"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        1749209109
+       ],
+       [
+        3913600130
+       ]
+      ],
+      "parts": [
+       [
+        "Tempered Edge"
+       ],
+       [
+        "Enduring Guard"
+       ]
+      ]
+     }
+    },
+    "PVE": {
+     "Repulsor Brace + Bait and Switch": {
+      "traits": [
+       [
+        "Repulsor Brace"
+       ],
+       [
+        "Bait and Switch"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        776531651
+       ],
+       [
+        3078487919
+       ]
+      ],
+      "parts": [
+       [
+        "Tempered Edge"
+       ],
+       [
+        "Enduring Guard"
+       ]
+      ]
+     },
+     "Flash Counter + Bait and Switch": {
+      "traits": [
+       [
+        "Flash Counter"
+       ],
+       [
+        "Bait and Switch"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        2244851822
+       ],
+       [
+        3078487919
+       ]
+      ],
+      "parts": [
+       [
+        "Tempered Edge"
+       ],
+       [
+        "Enduring Guard"
+       ]
+      ]
+     }
+    },
+    "ELEM": {
+     "Repulsor Brace + Destabilizing Rounds": {
+      "traits": [
+       [
+        "Repulsor Brace"
+       ],
+       [
+        "Destabilizing Rounds"
+       ]
+      ],
+      "trait_hashes": [
+       [
+        776531651
+       ],
+       [
+        2048641572
        ]
       ],
       "parts": [

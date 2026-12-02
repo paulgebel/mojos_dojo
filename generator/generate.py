@@ -4,7 +4,7 @@ from rules import *
 
 I = json.load(open('../items.json'))
 D = json.load(open('pools.json'))
-VERSION = 'v2.26'
+VERSION = 'v2.27'
 PRIORITY = ['DEEP','PVE','PVP','ELEM','ABTY','UTLY','JKPT']  # Paul's tie order (2026-10-25; DEEP first 2026-12-01); also note tag order
 # v2.24: a v2.23 PVE/PVP target moves only when the new best pair beats it by a full point (half-point
 # score gaps and ties are noise, and every move re-opens keepers). prior_targets.json is that frozen
